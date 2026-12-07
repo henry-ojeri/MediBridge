@@ -1,0 +1,1085 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Apply to join MediBridge as a healthcare professional and connect with people seeking healthcare services.">
+
+    <title>Join MediBridge | Healthcare Professional Registration</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/professional-register.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/professional-register.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+
+                <a href="index.html" data-translate="home">Home</a>
+
+                <a href="professionals.html" data-translate="findProfessionals">Find Professionals</a>
+
+                <a href="how-it-works.html" data-translate="howItWorks">How It Works</a>
+
+                <a href="safety.html" data-translate="safety">Safety & Trust</a>
+
+                <a href="contact.html" data-translate="contact">Contact</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <select class="language-switcher" id="language-switcher"
+                    aria-label="Select language">
+
+                    <option value="en">English</option>
+                    <option value="ha">Hausa</option>
+                    <option value="ig">Igbo</option>
+                    <option value="yo">Yoruba</option>
+                    <option value="fr">French</option>
+                    <option value="es">Spanish</option>
+
+                </select>
+
+                <button type="button" class="theme-toggle"
+                    aria-label="Switch to dark mode">
+                    ☾
+                </button>
+
+                <a href="professionals.html" class="btn btn-outline"
+                    data-translate="findCare">
+                    Find Care
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- REGISTRATION HERO -->
+
+    <section class="registration-hero">
+
+        <div class="container">
+
+            <div class="registration-hero-content">
+
+                <span class="eyebrow" data-translate="professionalRegisterEyebrow">
+                    FOR HEALTHCARE PROFESSIONALS
+                </span>
+
+                <h1 data-translate="professionalRegisterHeroTitle">
+                    Join MediBridge and Make Healthcare More Accessible
+                </h1>
+
+                <p data-translate="professionalRegisterHeroDescription">
+                    Connect with people seeking healthcare services and make
+                    your professional services easier to discover.
+                </p>
+
+                <a href="#registration-form" class="btn btn-primary"
+                    data-translate="startApplication">
+                    Start Your Application
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REGISTRATION INFORMATION -->
+
+    <section class="registration-intro-section">
+
+        <div class="container">
+
+            <div class="registration-intro-heading">
+
+                <span class="eyebrow" data-translate="gettingStarted">
+                    GETTING STARTED
+                </span>
+
+                <h2 data-translate="professionalRegisterIntroTitle">
+                    Apply to Become a MediBridge Professional
+                </h2>
+
+                <p data-translate="professionalRegisterIntroDescription">
+                    Complete the application form with accurate information
+                    about your professional background, qualifications and
+                    the healthcare services you offer.
+                </p>
+
+            </div>
+
+
+            <div class="registration-benefits-grid">
+
+                <article class="registration-benefit-card">
+
+                    <div class="benefit-icon">01</div>
+
+                    <h3 data-translate="createProfessionalProfile">
+                        Create Your Professional Profile
+                    </h3>
+
+                    <p data-translate="createProfessionalProfileDescription">
+                        Provide your personal details, professional role,
+                        location and areas of practice.
+                    </p>
+
+                </article>
+
+
+                <article class="registration-benefit-card">
+
+                    <div class="benefit-icon">02</div>
+
+                    <h3 data-translate="provideQualifications">
+                        Provide Your Qualifications
+                    </h3>
+
+                    <p data-translate="provideQualificationsDescription">
+                        Share information about your training, professional
+                        qualifications and relevant experience.
+                    </p>
+
+                </article>
+
+
+                <article class="registration-benefit-card">
+
+                    <div class="benefit-icon">03</div>
+
+                    <h3 data-translate="applicationReview">
+                        Application Review
+                    </h3>
+
+                    <p data-translate="applicationReviewDescription">
+                        In a fully operational MediBridge platform, submitted
+                        applications would be reviewed before professionals
+                        could offer services.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REGISTRATION FORM -->
+
+    <section class="registration-form-section" id="registration-form">
+
+        <div class="container">
+
+            <div class="registration-form-heading">
+
+                <span class="eyebrow" data-translate="professionalApplication">
+                    PROFESSIONAL APPLICATION
+                </span>
+
+                <h2 data-translate="professionalRegistrationForm">
+                    Professional Registration Form
+                </h2>
+
+                <p data-translate="professionalFormInstructions">
+                    Fill in the details below. Fields marked with an
+                    asterisk (*) are required.
+                </p>
+
+            </div>
+
+
+            <div class="registration-form-container">
+
+                <form class="professional-registration-form"
+                    id="professional-registration-form">
+
+
+                    <!-- PERSONAL INFORMATION -->
+
+                    <div class="form-section-heading">
+
+                        <span class="form-step">01</span>
+
+                        <div>
+                            <h3 data-translate="personalInformation">
+                                Personal Information
+                            </h3>
+
+                            <p data-translate="tellUsAboutYourself">
+                                Tell us about yourself.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="first-name" data-translate="firstName">
+                                First Name *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="first-name"
+                                name="firstName"
+                                placeholder="Enter your first name"
+                                data-translate-placeholder="enterFirstName"
+                                autocomplete="given-name"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="last-name" data-translate="lastName">
+                                Last Name *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="last-name"
+                                name="lastName"
+                                placeholder="Enter your last name"
+                                data-translate-placeholder="enterLastName"
+                                autocomplete="family-name"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email" data-translate="emailAddress">
+                                Email Address *
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="you@example.com"
+                                data-translate-placeholder="enterEmail"
+                                autocomplete="email"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="phone" data-translate="phoneNumber">
+                                Phone Number *
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter your phone number"
+                                data-translate-placeholder="enterPhoneNumber"
+                                autocomplete="tel"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="date-of-birth" data-translate="dateOfBirth">
+                                Date of Birth *
+                            </label>
+
+                            <input
+                                type="date"
+                                id="date-of-birth"
+                                name="dateOfBirth"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="gender" data-translate="gender">
+                                Gender
+                            </label>
+
+                            <select id="gender" name="gender">
+
+                                <option value="" data-translate="selectOption">
+                                    Select an option
+                                </option>
+
+                                <option value="female" data-translate="female">
+                                    Female
+                                </option>
+
+                                <option value="male" data-translate="male">
+                                    Male
+                                </option>
+
+                                <option value="prefer-not-to-say"
+                                    data-translate="preferNotToSay">
+                                    Prefer not to say
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROFESSIONAL INFORMATION -->
+
+                    <div class="form-section-heading">
+
+                        <span class="form-step">02</span>
+
+                        <div>
+                            <h3 data-translate="professionalInformation">
+                                Professional Information
+                            </h3>
+
+                            <p data-translate="provideHealthcareProfessionDetails">
+                                Provide details about your healthcare profession.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="professional-role"
+                                data-translate="professionalRole">
+                                Professional Role *
+                            </label>
+
+                            <select
+                                id="professional-role"
+                                name="professionalRole"
+                                required>
+
+                                <option value="" data-translate="selectProfessionalRole">
+                                    Select your professional role
+                                </option>
+
+                                <option value="doctor" data-translate="medicalDoctor">
+                                    Medical Doctor
+                                </option>
+
+                                <option value="nurse" data-translate="registeredNurse">
+                                    Registered Nurse
+                                </option>
+
+                                <option value="specialist" data-translate="medicalSpecialist">
+                                    Medical Specialist
+                                </option>
+
+                                <option value="pharmacist" data-translate="pharmacist">
+                                    Pharmacist
+                                </option>
+
+                                <option value="physiotherapist" data-translate="physiotherapist">
+                                    Physiotherapist
+                                </option>
+
+                                <option value="midwife" data-translate="midwife">
+                                    Midwife
+                                </option>
+
+                                <option value="other" data-translate="otherHealthcareProfessional">
+                                    Other Healthcare Professional
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="specialty"
+                                data-translate="specialtyOrPractice">
+                                Specialty or Area of Practice *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="specialty"
+                                name="specialty"
+                                placeholder="e.g. Paediatrics, Cardiology"
+                                data-translate-placeholder="enterSpecialty"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="license-number"
+                                data-translate="professionalRegistrationNumber">
+                                Professional Registration Number *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="license-number"
+                                name="licenseNumber"
+                                placeholder="Enter your registration number"
+                                data-translate-placeholder="enterRegistrationNumber"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="issuing-body"
+                                data-translate="professionalRegulatoryBody">
+                                Professional Regulatory Body *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="issuing-body"
+                                name="issuingBody"
+                                placeholder="e.g. Relevant professional council"
+                                data-translate-placeholder="enterRegulatoryBody"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="experience"
+                                data-translate="yearsOfExperience">
+                                Years of Professional Experience *
+                            </label>
+
+                            <select
+                                id="experience"
+                                name="experience"
+                                required>
+
+                                <option value="" data-translate="selectExperience">
+                                    Select experience
+                                </option>
+
+                                <option value="less-than-1" data-translate="lessThanOneYear">
+                                    Less than 1 year
+                                </option>
+
+                                <option value="1-3" data-translate="oneToThreeYears">
+                                    1–3 years
+                                </option>
+
+                                <option value="4-6" data-translate="fourToSixYears">
+                                    4–6 years
+                                </option>
+
+                                <option value="7-10" data-translate="sevenToTenYears">
+                                    7–10 years
+                                </option>
+
+                                <option value="above-10" data-translate="aboveTenYears">
+                                    Above 10 years
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="qualification"
+                                data-translate="highestProfessionalQualification">
+                                Highest Professional Qualification *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="qualification"
+                                name="qualification"
+                                placeholder="e.g. MBBS, BNSc"
+                                data-translate-placeholder="enterQualification"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- LOCATION -->
+
+                    <div class="form-section-heading">
+
+                        <span class="form-step">03</span>
+
+                        <div>
+                            <h3 data-translate="locationInformation">
+                                Location Information
+                            </h3>
+
+                            <p data-translate="tellUsWhereYouAreBased">
+                                Tell us where you are based.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="state" data-translate="state">
+                                State *
+                            </label>
+
+                            <select id="state" name="state" required>
+
+                                <option value="" data-translate="selectState">
+                                    Select your state
+                                </option>
+
+                                <option value="abia" data-translate="stateAbia">Abia</option>
+                                <option value="adamawa" data-translate="stateAdamawa">Adamawa</option>
+                                <option value="akwa-ibom" data-translate="stateAkwaIbom">Akwa Ibom</option>
+                                <option value="anambra" data-translate="stateAnambra">Anambra</option>
+                                <option value="bauchi" data-translate="stateBauchi">Bauchi</option>
+                                <option value="bayelsa" data-translate="stateBayelsa">Bayelsa</option>
+                                <option value="benue" data-translate="stateBenue">Benue</option>
+                                <option value="borno" data-translate="stateBorno">Borno</option>
+                                <option value="cross-river" data-translate="stateCrossRiver">Cross River</option>
+                                <option value="delta" data-translate="stateDelta">Delta</option>
+                                <option value="ebonyi" data-translate="stateEbonyi">Ebonyi</option>
+                                <option value="edo" data-translate="stateEdo">Edo</option>
+                                <option value="ekiti" data-translate="stateEkiti">Ekiti</option>
+                                <option value="enugu" data-translate="stateEnugu">Enugu</option>
+                                <option value="gombe" data-translate="stateGombe">Gombe</option>
+                                <option value="imo" data-translate="stateImo">Imo</option>
+                                <option value="jigawa" data-translate="stateJigawa">Jigawa</option>
+                                <option value="kaduna" data-translate="stateKaduna">Kaduna</option>
+                                <option value="kano" data-translate="stateKano">Kano</option>
+                                <option value="katsina" data-translate="stateKatsina">Katsina</option>
+                                <option value="kebbi" data-translate="stateKebbi">Kebbi</option>
+                                <option value="kogi" data-translate="stateKogi">Kogi</option>
+                                <option value="kwara" data-translate="stateKwara">Kwara</option>
+                                <option value="lagos" data-translate="stateLagos">Lagos</option>
+                                <option value="nasarawa" data-translate="stateNasarawa">Nasarawa</option>
+                                <option value="niger" data-translate="stateNiger">Niger</option>
+                                <option value="ogun" data-translate="stateOgun">Ogun</option>
+                                <option value="ondo" data-translate="stateOndo">Ondo</option>
+                                <option value="osun" data-translate="stateOsun">Osun</option>
+                                <option value="oyo" data-translate="stateOyo">Oyo</option>
+                                <option value="plateau" data-translate="statePlateau">Plateau</option>
+                                <option value="rivers" data-translate="stateRivers">Rivers</option>
+                                <option value="sokoto" data-translate="stateSokoto">Sokoto</option>
+                                <option value="taraba" data-translate="stateTaraba">Taraba</option>
+                                <option value="yobe" data-translate="stateYobe">Yobe</option>
+                                <option value="zamfara" data-translate="stateZamfara">Zamfara</option>
+                                <option value="fct" data-translate="federalCapitalTerritory">
+                                    Federal Capital Territory
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="city" data-translate="cityOrTown">
+                                City or Town *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="city"
+                                name="city"
+                                placeholder="Enter your city or town"
+                                data-translate-placeholder="enterCityOrTown"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group full-width">
+
+                            <label for="work-address" data-translate="practiceAddress">
+                                Practice Address
+                            </label>
+
+                            <input
+                                type="text"
+                                id="work-address"
+                                name="workAddress"
+                                placeholder="Enter your practice address"
+                                data-translate-placeholder="enterPracticeAddress">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SERVICES -->
+
+                    <div class="form-section-heading">
+
+                        <span class="form-step">04</span>
+
+                        <div>
+                            <h3 data-translate="servicesOffered">
+                                Services Offered
+                            </h3>
+
+                            <p data-translate="selectHealthcareServices">
+                                Select the types of healthcare services you provide.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label data-translate="typeOfCareOffered">
+                            What type of care do you offer? *
+                        </label>
+
+                        <div class="registration-checkbox-group">
+
+                            <label class="registration-checkbox">
+
+                                <input
+                                    type="checkbox"
+                                    name="careType"
+                                    value="online">
+
+                                <span data-translate="onlineConsultations">
+                                    Online Consultations
+                                </span>
+
+                            </label>
+
+
+                            <label class="registration-checkbox">
+
+                                <input
+                                    type="checkbox"
+                                    name="careType"
+                                    value="home">
+
+                                <span data-translate="homeHealthcareVisits">
+                                    Home Healthcare Visits
+                                </span>
+
+                            </label>
+
+
+                            <label class="registration-checkbox">
+
+                                <input
+                                    type="checkbox"
+                                    name="careType"
+                                    value="both">
+
+                                <span data-translate="onlineAndHomeHealthcare">
+                                    Both Online and Home Healthcare
+                                </span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="consultation-fee"
+                                data-translate="indicativeConsultationFee">
+                                Indicative Consultation Fee (₦)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="consultation-fee"
+                                name="consultationFee"
+                                min="0"
+                                step="500"
+                                placeholder="e.g. 10000"
+                                data-translate-placeholder="enterConsultationFee">
+
+                            <small data-translate="indicativeFeeNotice">
+                                This is an indicative amount for the demonstration form.
+                            </small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="service-area" data-translate="preferredServiceArea">
+                                Preferred Service Area
+                            </label>
+
+                            <input
+                                type="text"
+                                id="service-area"
+                                name="serviceArea"
+                                placeholder="e.g. Ikeja, Lekki, Surulere"
+                                data-translate-placeholder="enterPreferredServiceArea">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DOCUMENTS -->
+
+                    <div class="form-section-heading">
+
+                        <span class="form-step">05</span>
+
+                        <div>
+                            <h3 data-translate="supportingDocuments">
+                                Supporting Documents
+                            </h3>
+
+                            <p data-translate="supportingDocumentsDescription">
+                                Indicate the documents you would provide during
+                                a real professional application.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="qualification-document"
+                            data-translate="qualificationDocument">
+                            Professional Qualification Document
+                        </label>
+
+                        <input
+                            type="file"
+                            id="qualification-document"
+                            name="qualificationDocument"
+                            accept=".pdf,.jpg,.jpeg,.png">
+
+                        <small data-translate="qualificationDocumentNotice">
+                            Accepted formats: PDF, JPG and PNG.
+                            Maximum file size: 5MB.
+                        </small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="license-document"
+                            data-translate="licenseDocument">
+                            Professional License Document
+                        </label>
+
+                        <input
+                            type="file"
+                            id="license-document"
+                            name="licenseDocument"
+                            accept=".pdf,.jpg,.jpeg,.png">
+
+                        <small data-translate="licenseDocumentNotice">
+                            Accepted formats: PDF, JPG and PNG.
+                            Maximum file size: 5MB.
+                        </small>
+
+                    </div>
+
+
+                    <!-- ADDITIONAL INFORMATION -->
+
+                    <div class="form-section-heading">
+
+                        <span class="form-step">06</span>
+
+                        <div>
+                            <h3 data-translate="additionalInformation">
+                                Additional Information
+                            </h3>
+
+                            <p data-translate="additionalInformationDescription">
+                                Tell us anything else relevant to your application.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="professional-bio"
+                            data-translate="professionalIntroduction">
+                            Professional Introduction
+                        </label>
+
+                        <textarea
+                            id="professional-bio"
+                            name="professionalBio"
+                            rows="5"
+                            placeholder="Briefly describe your professional background and the services you provide."
+                            data-translate-placeholder="enterProfessionalIntroduction"></textarea>
+
+                    </div>
+
+
+                    <!-- DECLARATION -->
+
+                    <div class="registration-declaration">
+
+                        <label class="declaration-checkbox">
+
+                            <input
+                                type="checkbox"
+                                id="declaration"
+                                name="declaration"
+                                required>
+
+                            <span data-translate="professionalDeclaration">
+                                I confirm that the information provided is
+                                accurate and complete to the best of my knowledge.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- SUBMIT -->
+
+                    <div class="registration-submit-section">
+
+                        <p class="form-demo-notice"
+                            data-translate="professionalFormDemoNotice">
+                            This is a frontend demonstration. Your information
+                            and documents will not be sent or stored.
+                        </p>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary registration-submit-button"
+                            data-translate="submitApplication">
+
+                            Submit Application
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="registration-message" id="registration-message"
+                        role="status" aria-live="polite"></div>
+
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REGISTRATION CTA -->
+
+    <section class="registration-cta-section">
+
+        <div class="container">
+
+            <div class="registration-cta-content">
+
+                <h2 data-translate="questionsAboutJoining">
+                    Have Questions About Joining MediBridge?
+                </h2>
+
+                <p data-translate="questionsAboutJoiningDescription">
+                    Visit our contact page for more information about the platform.
+                </p>
+
+                <a href="contact.html" class="btn btn-outline"
+                    data-translate="contactMediBridge">
+                    Contact MediBridge
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p>
+                        <span data-translate="tagline">Healthcare, Closer to You.</span>
+                        <span data-translate="footerDescription">
+                            Connecting people with healthcare professionals
+                            through accessible healthcare services.
+                        </span>
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="explore">Explore</h3>
+
+                    <a href="index.html" data-translate="home">Home</a>
+
+                    <a href="professionals.html" data-translate="findProfessionals">
+                        Find Professionals
+                    </a>
+
+                    <a href="how-it-works.html" data-translate="howItWorks">
+                        How It Works
+                    </a>
+
+                    <a href="safety.html" data-translate="safety">
+                        Safety & Trust
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="forPatients">For Patients</h3>
+
+                    <a href="login.html" data-translate="patientLogin">
+                        Patient Login
+                    </a>
+
+                    <a href="register.html" data-translate="createAccount">
+                        Create an Account
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="forProfessionals">For Professionals</h3>
+
+                    <a href="professional-register.html"
+                        data-translate="joinAsProfessional">
+                        Join as a Professional
+                    </a>
+
+                    <a href="contact.html"
+                        data-translate="professionalEnquiries">
+                        Professional Enquiries
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="moreInformation">More Information</h3>
+
+                    <a href="contact.html" data-translate="contact">
+                        Contact
+                    </a>
+
+                    <a href="privacy.html" data-translate="privacyPolicy">
+                        Privacy Policy
+                    </a>
+
+                    <a href="terms.html" data-translate="termsOfService">
+                        Terms of Service
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 MediBridge.
+                    <span data-translate="allRightsReserved">All rights reserved.</span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>

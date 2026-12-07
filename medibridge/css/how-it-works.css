@@ -1,0 +1,919 @@
+
+/* =========================================
+   1. COLOUR VARIABLES
+========================================= */
+
+:root {
+    --primary-color: #2563EB;
+    --secondary-color: #16324F;
+    --accent-color: #0F9D8A;
+
+    --background-color: #FFFFFF;
+    --surface-color: #F5F8FC;
+    --card-color: #FFFFFF;
+
+    --text-color: #1E293B;
+    --muted-color: #64748B;
+    --border-color: #E2E8F0;
+
+    --success-color: #15803D;
+    --warning-color: #D97706;
+    --danger-color: #DC2626;
+
+    --font-family: 'Poppins', sans-serif;
+    --container-width: 1200px;
+}
+
+[data-theme="dark"] {
+    --primary-color: #3B82F6;
+    --secondary-color: #F1F5F9;
+    --accent-color: #2DD4BF;
+
+    --background-color: #0F172A;
+    --surface-color: #1E293B;
+    --card-color: #1E293B;
+
+    --text-color: #F1F5F9;
+    --muted-color: #94A3B8;
+    --border-color: #334155;
+
+    --success-color: #4ADE80;
+    --warning-color: #FBBF24;
+    --danger-color: #F87171;
+}
+
+
+/* =========================================
+   2. GENERAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+    font-size: 14px;
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+
+/* =========================================
+   3. HEADER AND NAVIGATION
+========================================= */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: var(--card-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header-container {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-color);
+    font-size: 21px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border-radius: 10px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.brand-highlight {
+    color: var(--primary-color);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--primary-color);
+}
+
+.main-nav a.active {
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--card-color);
+    color: var(--text-color);
+    font-size: 19px;
+}
+
+
+/* =========================================
+   4. BUTTONS AND TEXT LINKS
+========================================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #1D4ED8;
+}
+
+.btn-outline {
+    border-color: var(--border-color);
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.btn-outline:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-light {
+    background-color: #FFFFFF;
+    color: #16324F;
+}
+
+.btn-light:hover {
+    background-color: #EAF1FA;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--accent-color);
+}
+
+
+/* =========================================
+   5. SECTION HEADINGS
+========================================= */
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 14px;
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.section-heading p {
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   6. PAGE HERO
+========================================= */
+
+.how-hero {
+    padding: 90px 0;
+    background-color: var(--surface-color);
+}
+
+.page-heading {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.page-heading h1 {
+    margin-bottom: 18px;
+    color: var(--text-color);
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.page-heading h1 span {
+    color: var(--primary-color);
+}
+
+.page-heading p {
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: var(--muted-color);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   7. HOW IT WORKS PROCESS SECTION
+========================================= */
+
+.process-section {
+    background-color: var(--background-color);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.process-card {
+    position: relative;
+    min-width: 0;
+    padding: 30px 23px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.process-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    transform: translateY(-4px);
+}
+
+.step-number {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    color: var(--border-color);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.process-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    background-color: var(--surface-color);
+    color: var(--primary-color);
+    font-size: 30px;
+}
+
+.process-card h3 {
+    margin-bottom: 12px;
+    color: var(--text-color);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.process-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   8. HEALTHCARE OPTIONS SECTION
+========================================= */
+
+.care-section {
+    background-color: var(--surface-color);
+}
+
+.care-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.care-card {
+    overflow: hidden;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.care-card:hover {
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    transform: translateY(-4px);
+}
+
+.care-image-wrapper {
+    width: 100%;
+    height: 270px;
+    overflow: hidden;
+}
+
+.care-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.care-card:hover .care-image {
+    transform: scale(1.04);
+}
+
+.care-card-content {
+    padding: 27px;
+}
+
+.care-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary-color);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+}
+
+.care-card-content h3 {
+    margin-bottom: 12px;
+    color: var(--text-color);
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.care-card-content p {
+    margin-bottom: 20px;
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   9. PROFESSIONALS JOIN SECTION
+========================================= */
+
+.professionals-join-section {
+    background-color: var(--background-color);
+}
+
+.join-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.join-content h2 {
+    margin-bottom: 18px;
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.join-content > p {
+    margin-bottom: 22px;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.join-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 28px;
+    list-style: none;
+}
+
+.join-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.join-list li span:first-child {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+    border-radius: 50%;
+    background-color: var(--surface-color);
+    color: var(--accent-color);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.join-list li span:last-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.join-visual {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.join-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   10. SAFETY SECTION
+========================================= */
+
+.how-safety-section {
+    background-color: var(--surface-color);
+}
+
+.safety-container {
+    display: flex;
+    justify-content: center;
+}
+
+.safety-content {
+    max-width: 760px;
+    text-align: center;
+}
+
+.safety-content h2 {
+    margin-bottom: 16px;
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.safety-content p {
+    margin-bottom: 22px;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   11. FINAL CALL TO ACTION
+========================================= */
+
+.how-cta-section {
+    padding: 70px 0;
+    background-color: var(--secondary-color);
+}
+
+.how-cta-container {
+    text-align: center;
+}
+
+.how-cta-container h2 {
+    max-width: 750px;
+    margin: 0 auto 15px;
+    color: #FFFFFF;
+    font-size: 31px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.how-cta-container p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #DCE6F2;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+    padding: 50px 0 35px;
+}
+
+.footer-brand {
+    max-width: 300px;
+}
+
+.footer-brand p {
+    margin-top: 15px;
+    color: var(--muted-color);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    margin-bottom: 5px;
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.footer-links a {
+    color: var(--muted-color);
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    padding: 20px 0;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: var(--muted-color);
+    font-size: 12px;
+}
+
+.footer-disclaimer {
+    margin-top: 7px;
+    font-size: 11px !important;
+}
+
+
+/* =========================================
+   13. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .header-container {
+        gap: 15px;
+    }
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .join-container {
+        gap: 35px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .how-hero {
+        padding: 70px 0;
+    }
+
+    .page-heading h1 {
+        font-size: 38px;
+    }
+
+    .join-container {
+        grid-template-columns: 1fr;
+    }
+
+    .join-visual {
+        height: 350px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .header-container {
+        justify-content: space-between;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 25px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+
+    .header-actions .btn {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .theme-toggle {
+        width: 34px;
+        height: 34px;
+    }
+
+    .main-nav {
+        gap: 12px 18px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .how-hero {
+        padding: 55px 0;
+    }
+
+    .page-heading h1 {
+        font-size: 31px;
+    }
+
+    .page-heading p {
+        font-size: 13px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .process-card {
+        padding: 25px 20px;
+    }
+
+    .care-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .care-image-wrapper {
+        height: 230px;
+    }
+
+    .care-card-content {
+        padding: 22px;
+    }
+
+    .join-content h2 {
+        font-size: 27px;
+    }
+
+    .join-visual {
+        height: 280px;
+    }
+
+    .safety-content h2 {
+        font-size: 27px;
+    }
+
+    .how-cta-section {
+        padding: 55px 0;
+    }
+
+    .how-cta-container h2 {
+        font-size: 26px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .header-actions .btn {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    .care-image-wrapper {
+        height: 200px;
+    }
+
+}
+
+
+/* =========================================
+   DARK MODE - HOW IT WORKS CTA
+========================================= */
+
+[data-theme="dark"] .how-cta-section {
+    background: #1E293B;
+    color: #F1F5F9;
+}
+
+[data-theme="dark"] .how-cta-section h1,
+[data-theme="dark"] .how-cta-section h2,
+[data-theme="dark"] .how-cta-section h3 {
+    color: #F1F5F9;
+}
+
+[data-theme="dark"] .how-cta-section p {
+    color: #CBD5E1;
+}
+
+
+/* =========================================
+   LANGUAGE SWITCHER
+========================================= */
+
+.language-switcher {
+    padding: 9px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--card-color);
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-switcher:focus {
+    border-color: var(--primary-color);
+}

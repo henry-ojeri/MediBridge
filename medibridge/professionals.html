@@ -1,0 +1,667 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Find doctors, nurses and healthcare professionals for online consultations and home healthcare with MediBridge.">
+
+    <title>Find Healthcare Professionals | MediBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/professionals.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/professionals.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html" data-translate="home">Home</a>
+                <a href="professionals.html" class="active" aria-current="page"
+                    data-translate="findProfessionals">Find Professionals</a>
+                <a href="how-it-works.html" data-translate="howItWorks">How It Works</a>
+                <a href="safety.html" data-translate="safety">Safety</a>
+                <a href="contact.html" data-translate="contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <select class="language-switcher" id="language-switcher"
+                    aria-label="Select language">
+
+                    <option value="en">English</option>
+                    <option value="ha">Hausa</option>
+                    <option value="ig">Igbo</option>
+                    <option value="yo">Yoruba</option>
+                    <option value="fr">Français</option>
+                    <option value="es">Español</option>
+
+                </select>
+
+                <button class="theme-toggle" id="theme-toggle" type="button"
+                    aria-label="Switch colour theme">
+                    ◐
+                </button>
+
+                <a href="contact.html" class="btn btn-outline"
+                    data-translate="contactUs">Contact Us</a>
+
+                <a href="professional-register.html" class="btn btn-primary"
+                    data-translate="joinAsProfessional">Join as a Professional</a>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="professionals-hero">
+            <div class="container">
+
+                <div class="page-heading">
+                    <span class="eyebrow" data-translate="professionalsEyebrow">
+                        FIND THE RIGHT CARE
+                    </span>
+
+                    <h1 data-translate="professionalsTitle">
+                        Find healthcare professionals you can trust.
+                    </h1>
+
+                    <p data-translate="professionalsDescription">
+                        Explore doctors, nurses and other healthcare professionals
+                        available for online consultations and home healthcare.
+                    </p>
+                </div>
+
+                <!-- SEARCH PANEL -->
+
+                <form class="professional-search" action="professionals.html" method="get">
+
+                    <div class="search-field">
+                        <label for="professional-search" data-translate="nameOrKeyword">
+                            Name or keyword
+                        </label>
+
+                        <input type="search" id="professional-search" name="q"
+                            placeholder="e.g. Dr. Daniel or paediatrician"
+                            data-translate-placeholder="professionalSearchPlaceholder">
+                    </div>
+
+                    <div class="search-field">
+                        <label for="profession" data-translate="profession">
+                            Profession
+                        </label>
+
+                        <select id="profession" name="profession">
+                            <option value="" data-translate="allProfessionals">All professionals</option>
+                            <option value="doctor" data-translate="doctor">Doctor</option>
+                            <option value="nurse" data-translate="nurse">Nurse</option>
+                            <option value="specialist" data-translate="medicalSpecialist">Medical Specialist</option>
+                            <option value="therapist" data-translate="therapist">Therapist</option>
+                        </select>
+                    </div>
+
+                    <div class="search-field">
+                        <label for="location" data-translate="location">Location</label>
+
+                        <input type="text" id="location" name="location"
+                            placeholder="e.g. Lagos"
+                            data-translate-placeholder="locationPlaceholder">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary search-button"
+                        data-translate="searchProfessionals">
+                        Search Professionals
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- PROFESSIONAL DIRECTORY -->
+
+        <section class="directory-section">
+            <div class="container">
+
+                <div class="directory-heading">
+                    <div>
+                        <span class="eyebrow" data-translate="ourDirectory">OUR DIRECTORY</span>
+
+                        <h2 data-translate="healthcareProfessionals">
+                            Healthcare professionals
+                        </h2>
+
+                        <p data-translate="browseProfessionals">
+                            Browse available professionals and explore their profiles.
+                        </p>
+                    </div>
+
+                    <span class="results-count" data-translate="demoProfilesCount">
+                        5 demo profiles
+                    </span>
+                </div>
+
+                <div class="directory-layout">
+
+                    <!-- FILTER SIDEBAR -->
+
+                    <aside class="filter-sidebar">
+
+                        <div class="filter-heading">
+                            <h3 data-translate="filters">Filters</h3>
+
+                            <button type="button" class="clear-filters"
+                                data-translate="clearAll">
+                                Clear all
+                            </button>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4 data-translate="careType">Care type</h4>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="care-type" value="online">
+                                <span data-translate="onlineConsultation">Online consultation</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="care-type" value="home">
+                                <span data-translate="homeVisit">Home visit</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="care-type" value="both">
+                                <span data-translate="both">Both</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4 data-translate="availability">Availability</h4>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="availability" value="today">
+                                <span data-translate="availableToday">Available today</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="availability" value="week">
+                                <span data-translate="availableThisWeek">Available this week</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4 data-translate="specialty">Specialty</h4>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="specialty" value="general">
+                                <span data-translate="generalPractice">General Practice</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="specialty" value="paediatrics">
+                                <span data-translate="paediatrics">Paediatrics</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="specialty" value="nursing">
+                                <span data-translate="nursingCare">Nursing Care</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="specialty" value="cardiology">
+                                <span data-translate="cardiology">Cardiology</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4 data-translate="consultationFee">Consultation fee</h4>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="fee" value="low">
+                                <span data-translate="underTenThousand">Under ₦10,000</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="fee" value="medium">
+                                <span data-translate="tenToFourteenThousand">₦10,000 – ₦14,999</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox" name="fee" value="high">
+                                <span data-translate="fifteenThousandAbove">₦15,000 and above</span>
+                            </label>
+                        </div>
+
+                    </aside>
+
+                    <!-- PROFESSIONAL LISTINGS -->
+
+                    <div class="professional-results">
+
+                        <div class="results-toolbar">
+                            <p>
+                                <span data-translate="showing">Showing</span>
+                                <strong>5 <span data-translate="professionals">professionals</span></strong>
+                            </p>
+
+                            <div class="sort-control">
+                                <label for="sort-professionals" data-translate="sortBy">Sort by:</label>
+
+                                <select id="sort-professionals" name="sort">
+                                    <option value="recommended" data-translate="recommended">Recommended</option>
+                                    <option value="rating" data-translate="highestRated">Highest rated</option>
+                                    <option value="price-low" data-translate="lowestFee">Lowest fee</option>
+                                    <option value="price-high" data-translate="highestFee">Highest fee</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="professionals-list">
+
+                            <!-- PROFESSIONAL 1 -->
+
+                            <article class="directory-card" data-availability="today week">
+
+                                <img src="images/docexam.jpg"
+                                    alt="Doctor in a medical setting"
+                                    class="directory-image">
+
+                                <div class="directory-card-content">
+
+                                    <div class="professional-card-top">
+                                        <div>
+                                            <span class="demo-label" data-translate="demoProfile">Demo profile</span>
+                                            <h3>Dr. Daniel Okafor</h3>
+                                            <p class="professional-specialty"
+                                                data-translate="generalPractitioner">
+                                                General Practitioner
+                                            </p>
+                                        </div>
+
+                                        <span class="verification-badge"
+                                            data-translate="demoVerification">
+                                            Demo verification
+                                        </span>
+                                    </div>
+
+                                    <p class="professional-description"
+                                        data-translate="danielDescription">
+                                        Provides general medical consultations,
+                                        health assessments and preventive care.
+                                    </p>
+
+                                    <div class="professional-meta">
+                                        <span>★ 4.9 <small>(<span data-translate="demoRating">Demo rating</span>)</small></span>
+                                        <span>Lagos, Nigeria</span>
+                                    </div>
+
+                                    <div class="professional-services">
+                                        <span data-translate="onlineConsultation">Online consultation</span>
+                                        <span data-translate="homeVisits">Home visits</span>
+                                    </div>
+
+                                    <div class="directory-card-bottom">
+                                        <p class="professional-fee">
+                                            <strong>₦12,000</strong>
+                                            <small data-translate="sampleConsultationFee">Sample consultation fee</small>
+                                        </p>
+
+                                        <a href="professional-profile.html?id=daniel"
+                                            class="btn btn-primary" data-translate="viewProfile">
+                                            View Profile
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+
+                            <!-- PROFESSIONAL 2 -->
+
+                            <article class="directory-card" data-availability="week">
+
+                                <img src="images/nurse.jpg"
+                                    alt="Nurse in a healthcare setting"
+                                    class="directory-image">
+
+                                <div class="directory-card-content">
+
+                                    <div class="professional-card-top">
+                                        <div>
+                                            <span class="demo-label" data-translate="demoProfile">Demo profile</span>
+                                            <h3>Amaka Nwosu</h3>
+                                            <p class="professional-specialty"
+                                                data-translate="registeredNurse">
+                                                Registered Nurse
+                                            </p>
+                                        </div>
+
+                                        <span class="verification-badge"
+                                            data-translate="demoVerification">
+                                            Demo verification
+                                        </span>
+                                    </div>
+
+                                    <p class="professional-description"
+                                        data-translate="amakaDescription">
+                                        Offers nursing support, basic health
+                                        assessments and home healthcare assistance.
+                                    </p>
+
+                                    <div class="professional-meta">
+                                        <span>★ 4.8 <small>(<span data-translate="demoRating">Demo rating</span>)</small></span>
+                                        <span>Ikeja, Lagos</span>
+                                    </div>
+
+                                    <div class="professional-services">
+                                        <span data-translate="homeVisits">Home visits</span>
+                                        <span data-translate="nursingCare">Nursing care</span>
+                                    </div>
+
+                                    <div class="directory-card-bottom">
+                                        <p class="professional-fee">
+                                            <strong>₦8,000</strong>
+                                            <small data-translate="sampleServiceFee">Sample service fee</small>
+                                        </p>
+
+                                        <a href="professional-profile.html?id=amaka"
+                                            class="btn btn-primary" data-translate="viewProfile">
+                                            View Profile
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+
+                            <!-- PROFESSIONAL 3 -->
+
+                            <article class="directory-card" data-availability="today week">
+
+                                <img src="images/femaledoc.jpg"
+                                    alt="Female doctor in a clinical environment"
+                                    class="directory-image">
+
+                                <div class="directory-card-content">
+
+                                    <div class="professional-card-top">
+                                        <div>
+                                            <span class="demo-label" data-translate="demoProfile">Demo profile</span>
+                                            <h3>Dr. Esther Obi</h3>
+                                            <p class="professional-specialty"
+                                                data-translate="paediatrician">
+                                                Paediatrician
+                                            </p>
+                                        </div>
+
+                                        <span class="verification-badge"
+                                            data-translate="demoVerification">
+                                            Demo verification
+                                        </span>
+                                    </div>
+
+                                    <p class="professional-description"
+                                        data-translate="estherDescription">
+                                        Focuses on children's health, routine
+                                        assessments and paediatric consultations.
+                                    </p>
+
+                                    <div class="professional-meta">
+                                        <span>★ 4.9 <small>(<span data-translate="demoRating">Demo rating</span>)</small></span>
+                                        <span>Yaba, Lagos</span>
+                                    </div>
+
+                                    <div class="professional-services">
+                                        <span data-translate="onlineConsultation">Online consultation</span>
+                                        <span data-translate="homeVisits">Home visits</span>
+                                    </div>
+
+                                    <div class="directory-card-bottom">
+                                        <p class="professional-fee">
+                                            <strong>₦15,000</strong>
+                                            <small data-translate="sampleConsultationFee">Sample consultation fee</small>
+                                        </p>
+
+                                        <a href="professional-profile.html?id=esther"
+                                            class="btn btn-primary" data-translate="viewProfile">
+                                            View Profile
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+
+                            <!-- PROFESSIONAL 4 -->
+
+                            <article class="directory-card" data-availability="week">
+
+                                <img src="images/doctor.jpg"
+                                    alt="Doctor in a professional medical environment"
+                                    class="directory-image">
+
+                                <div class="directory-card-content">
+
+                                    <div class="professional-card-top">
+                                        <div>
+                                            <span class="demo-label" data-translate="demoProfile">Demo profile</span>
+                                            <h3>Dr. Michael Eze</h3>
+                                            <p class="professional-specialty"
+                                                data-translate="cardiologist">
+                                                Cardiologist
+                                            </p>
+                                        </div>
+
+                                        <span class="verification-badge"
+                                            data-translate="demoVerification">
+                                            Demo verification
+                                        </span>
+                                    </div>
+
+                                    <p class="professional-description"
+                                        data-translate="michaelDescription">
+                                        Provides consultations relating to heart
+                                        health and cardiovascular assessments.
+                                    </p>
+
+                                    <div class="professional-meta">
+                                        <span>★ 4.7 <small>(<span data-translate="demoRating">Demo rating</span>)</small></span>
+                                        <span>Victoria Island, Lagos</span>
+                                    </div>
+
+                                    <div class="professional-services">
+                                        <span data-translate="onlineConsultation">Online consultation</span>
+                                    </div>
+
+                                    <div class="directory-card-bottom">
+                                        <p class="professional-fee">
+                                            <strong>₦20,000</strong>
+                                            <small data-translate="sampleConsultationFee">Sample consultation fee</small>
+                                        </p>
+
+                                        <a href="professional-profile.html?id=michael"
+                                            class="btn btn-primary" data-translate="viewProfile">
+                                            View Profile
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+
+                            <!-- PROFESSIONAL 5 -->
+
+                            <article class="directory-card" data-availability="today week">
+
+                                <img src="images/professional.jpg"
+                                    alt="Healthcare professional providing patient care"
+                                    class="directory-image">
+
+                                <div class="directory-card-content">
+
+                                    <div class="professional-card-top">
+                                        <div>
+                                            <span class="demo-label" data-translate="demoProfile">Demo profile</span>
+                                            <h3>Grace Adeyemi</h3>
+                                            <p class="professional-specialty"
+                                                data-translate="homeHealthcareNurse">
+                                                Home Healthcare Nurse
+                                            </p>
+                                        </div>
+
+                                        <span class="verification-badge"
+                                            data-translate="demoVerification">
+                                            Demo verification
+                                        </span>
+                                    </div>
+
+                                    <p class="professional-description"
+                                        data-translate="graceDescription">
+                                        Provides home-based nursing assistance
+                                        and support with everyday care needs.
+                                    </p>
+
+                                    <div class="professional-meta">
+                                        <span>★ 4.8 <small>(<span data-translate="demoRating">Demo rating</span>)</small></span>
+                                        <span>Surulere, Lagos</span>
+                                    </div>
+
+                                    <div class="professional-services">
+                                        <span data-translate="homeVisits">Home visits</span>
+                                        <span data-translate="nursingCare">Nursing care</span>
+                                    </div>
+
+                                    <div class="directory-card-bottom">
+                                        <p class="professional-fee">
+                                            <strong>₦9,000</strong>
+                                            <small data-translate="sampleServiceFee">Sample service fee</small>
+                                        </p>
+
+                                        <a href="professional-profile.html?id=grace"
+                                            class="btn btn-primary" data-translate="viewProfile">
+                                            View Profile
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+
+                        </div>
+
+                        <p class="demo-notice" data-translate="directoryDemoNotice">
+                            These profiles and all displayed ratings, fees and
+                            verification labels are fictional examples for the
+                            MediBridge frontend demonstration.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+
+        <section class="directory-cta">
+            <div class="container">
+                <div class="directory-cta-content">
+                    <div>
+                        <h2 data-translate="professionalCtaHeading">
+                            Are you a healthcare professional?
+                        </h2>
+
+                        <p data-translate="professionalCtaDescription">
+                            Join MediBridge and make your services easier for
+                            patients to discover.
+                        </p>
+                    </div>
+
+                    <a href="professional-register.html" class="btn btn-light"
+                        data-translate="joinAsProfessional">
+                        Join as a Professional
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p data-translate="healthcareCloser">
+                        Healthcare, Closer to You.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-translate="explore">Explore</h3>
+                    <a href="index.html" data-translate="home">Home</a>
+                    <a href="professionals.html" data-translate="findProfessionals">Find Professionals</a>
+                    <a href="how-it-works.html" data-translate="howItWorks">How It Works</a>
+                    <a href="safety.html" data-translate="safetyAndTrust">Safety & Trust</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-translate="forPatients">For Patients</h3>
+                    <a href="login.html" data-translate="patientLogin">Patient Login</a>
+                    <a href="register.html" data-translate="createAccount">Create an Account</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-translate="forProfessionals">For Professionals</h3>
+                    <a href="professional-register.html" data-translate="joinAsProfessional">Join as a Professional</a>
+                    <a href="contact.html" data-translate="professionalEnquiries">Professional Enquiries</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-translate="support">Support</h3>
+                    <a href="contact.html" data-translate="contactUs">Contact Us</a>
+                    <a href="privacy.html" data-translate="privacyPolicy">Privacy Policy</a>
+                    <a href="terms.html" data-translate="termsOfService">Terms of Service</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MediBridge. All rights reserved.</p>
+                <p data-translate="healthcareCloser">Healthcare, Closer to You.</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

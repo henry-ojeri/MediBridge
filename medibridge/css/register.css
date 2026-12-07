@@ -1,0 +1,670 @@
+/* =========================================
+   MEDIBRIDGE
+   PATIENT REGISTRATION PAGE
+========================================= */
+
+
+/* =========================================
+   1. COLOUR VARIABLES
+========================================= */
+
+:root {
+    --primary-color: #2563EB;
+    --secondary-color: #16324F;
+    --accent-color: #0F9D8A;
+
+    --background-color: #FFFFFF;
+    --surface-color: #F5F8FC;
+    --card-color: #FFFFFF;
+
+    --text-color: #1E293B;
+    --muted-color: #64748B;
+    --border-color: #E2E8F0;
+
+    --success-color: #15803D;
+    --danger-color: #DC2626;
+
+    --shadow: 0 8px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================
+   2. DARK MODE VARIABLES
+========================================= */
+
+[data-theme="dark"] {
+    --primary-color: #3B82F6;
+    --secondary-color: #F1F5F9;
+    --accent-color: #2DD4BF;
+
+    --background-color: #0F172A;
+    --surface-color: #1E293B;
+    --card-color: #1E293B;
+
+    --text-color: #F1F5F9;
+    --muted-color: #94A3B8;
+    --border-color: #334155;
+
+    --success-color: #4ADE80;
+    --danger-color: #F87171;
+
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================================
+   3. GENERAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   4. HEADER
+========================================= */
+
+.site-header {
+    width: 100%;
+    background-color: var(--card-color);
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+    z-index: 100;
+}
+
+.header-container {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    white-space: nowrap;
+}
+
+.brand-icon {
+    width: 35px;
+    height: 35px;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.brand-highlight {
+    color: var(--primary-color);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.main-nav a {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.theme-toggle {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 19px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-outline {
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    background-color: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+
+/* =========================================
+   5. REGISTRATION SECTION
+========================================= */
+
+.register-section {
+    min-height: 700px;
+    padding: 75px 20px 90px;
+    background-color: var(--surface-color);
+}
+
+.register-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.register-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.register-intro h1 {
+    color: var(--secondary-color);
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 13px;
+}
+
+.register-intro p {
+    color: var(--muted-color);
+    font-size: 14px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   6. REGISTRATION CARD
+========================================= */
+
+.register-card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 38px;
+    box-shadow: var(--shadow);
+}
+
+.register-card-heading {
+    margin-bottom: 30px;
+}
+
+.register-card-heading h2 {
+    color: var(--secondary-color);
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.register-card-heading p {
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   7. FORM SECTIONS
+========================================= */
+
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section h3 {
+    color: var(--secondary-color);
+    font-size: 16px;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text-color);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    outline: none;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-size: 13px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input::placeholder {
+    color: var(--muted-color);
+    opacity: 0.8;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+}
+
+.form-group small {
+    display: block;
+    color: var(--muted-color);
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+
+/* =========================================
+   8. PASSWORD FIELD
+========================================= */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   9. TERMS AND CONDITIONS
+========================================= */
+
+.form-terms {
+    margin: 5px 0 25px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--muted-color);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.checkbox-label input {
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    accent-color: var(--primary-color);
+}
+
+.checkbox-label a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.checkbox-label a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   10. REGISTER BUTTON
+========================================= */
+
+.register-button {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    border-radius: 7px;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.register-button:hover {
+    background-color: #1D4ED8;
+}
+
+
+/* =========================================
+   11. FORM MESSAGE
+========================================= */
+
+.register-message {
+    display: none;
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.register-message.success {
+    display: block;
+    background-color: rgba(21, 128, 61, 0.1);
+    color: var(--success-color);
+}
+
+.register-message.error {
+    display: block;
+    background-color: rgba(220, 38, 38, 0.1);
+    color: var(--danger-color);
+}
+
+
+/* =========================================
+   12. LOGIN PROMPT
+========================================= */
+
+.login-prompt {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border-color);
+}
+
+.login-prompt p {
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+.login-prompt a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.login-prompt a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   13. DEMO NOTICE
+========================================= */
+
+.register-demo-notice {
+    margin-top: 22px;
+    padding: 16px 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    background-color: var(--card-color);
+}
+
+.register-demo-notice p {
+    color: var(--muted-color);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.register-demo-notice strong {
+    color: var(--secondary-color);
+}
+
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: #102A43;
+    color: #FFFFFF;
+    padding: 60px 0 25px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-brand .brand {
+    color: #FFFFFF;
+    margin-bottom: 18px;
+}
+
+.footer-brand .brand-highlight {
+    color: #60A5FA;
+}
+
+.footer-brand p {
+    max-width: 260px;
+    color: #CBD5E1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    color: #FFFFFF;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.footer-links a {
+    width: fit-content;
+    color: #CBD5E1;
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #60A5FA;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-top: 22px;
+}
+
+.footer-bottom p {
+    color: #CBD5E1;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   15. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .register-section {
+        padding: 55px 15px 65px;
+    }
+
+    .register-intro h1 {
+        font-size: 27px;
+    }
+
+    .register-intro p {
+        font-size: 13px;
+    }
+
+    .register-card {
+        padding: 25px 20px;
+    }
+
+    .register-card-heading h2 {
+        font-size: 21px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    .brand-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 21px;
+    }
+
+    .register-card {
+        padding: 22px 16px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ========================================
+   LANGUAGE SELECTOR
+======================================== */
+
+.language-switcher {
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-switcher:focus {
+    border-color: var(--primary);
+}

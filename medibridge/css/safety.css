@@ -1,0 +1,1018 @@
+
+/* =========================================
+   MEDIBRIDGE
+   SAFETY & TRUST PAGE
+   STANDALONE STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. COLOUR VARIABLES
+========================================= */
+
+:root {
+    --primary-color: #2563EB;
+    --secondary-color: #16324F;
+    --accent-color: #0F9D8A;
+
+    --background-color: #FFFFFF;
+    --surface-color: #F5F8FC;
+    --card-color: #FFFFFF;
+
+    --text-color: #1E293B;
+    --muted-color: #64748B;
+    --border-color: #E2E8F0;
+
+    --success-color: #15803D;
+    --warning-color: #D97706;
+    --danger-color: #DC2626;
+
+    --font-family: 'Poppins', sans-serif;
+    --container-width: 1200px;
+}
+
+[data-theme="dark"] {
+    --primary-color: #3B82F6;
+    --secondary-color: #F1F5F9;
+    --accent-color: #2DD4BF;
+
+    --background-color: #0F172A;
+    --surface-color: #1E293B;
+    --card-color: #1E293B;
+
+    --text-color: #F1F5F9;
+    --muted-color: #94A3B8;
+    --border-color: #334155;
+
+    --success-color: #4ADE80;
+    --warning-color: #FBBF24;
+    --danger-color: #F87171;
+}
+
+
+/* =========================================
+   2. GENERAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+    font-size: 14px;
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+
+/* =========================================
+   3. HEADER AND NAVIGATION
+========================================= */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: var(--card-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header-container {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-color);
+    font-size: 21px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border-radius: 10px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.brand-highlight {
+    color: var(--primary-color);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: var(--muted-color);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--primary-color);
+}
+
+.main-nav a.active {
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--card-color);
+    color: var(--text-color);
+    font-size: 19px;
+}
+
+
+/* =========================================
+   4. BUTTONS AND LINKS
+========================================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #1D4ED8;
+}
+
+.btn-outline {
+    border-color: var(--border-color);
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.btn-outline:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-light {
+    background-color: #FFFFFF;
+    color: #16324F;
+}
+
+.btn-light:hover {
+    background-color: #EAF1FA;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   5. SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 14px;
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.section-heading p {
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   6. PAGE HERO
+========================================= */
+
+.safety-hero {
+    padding: 90px 0;
+    background-color: var(--surface-color);
+}
+
+.page-heading {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.page-heading h1 {
+    margin-bottom: 18px;
+    color: var(--text-color);
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.page-heading h1 span {
+    color: var(--primary-color);
+}
+
+.page-heading p {
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: var(--muted-color);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   7. SAFETY INTRODUCTION
+========================================= */
+
+.safety-intro-section {
+    background-color: var(--background-color);
+}
+
+.safety-intro-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.safety-intro-content h2 {
+    margin-bottom: 18px;
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.safety-intro-content p {
+    margin-bottom: 16px;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.safety-intro-visual {
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.safety-intro-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   8. PROFESSIONAL VERIFICATION
+========================================= */
+
+.verification-section {
+    background-color: var(--surface-color);
+}
+
+.verification-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.verification-card {
+    padding: 30px 25px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.verification-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    transform: translateY(-4px);
+}
+
+.verification-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    background-color: var(--surface-color);
+    color: var(--primary-color);
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.verification-card h3 {
+    margin-bottom: 12px;
+    color: var(--text-color);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.verification-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.verification-notice {
+    max-width: 850px;
+    margin: 28px auto 0;
+    padding: 15px 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--card-color);
+    color: var(--muted-color);
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* =========================================
+   9. PATIENT SAFETY GUIDELINES
+========================================= */
+
+.safety-guidelines-section {
+    background-color: var(--background-color);
+}
+
+.guidelines-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.guideline-card {
+    padding: 28px 25px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.guideline-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    transform: translateY(-4px);
+}
+
+.guideline-number {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.guideline-card h3 {
+    margin-bottom: 12px;
+    color: var(--text-color);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.guideline-card p {
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   10. PRIVACY SECTION
+========================================= */
+
+.privacy-section {
+    background-color: var(--surface-color);
+}
+
+.privacy-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.privacy-visual {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.privacy-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.privacy-content h2 {
+    margin-bottom: 18px;
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.privacy-content > p {
+    margin-bottom: 20px;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.privacy-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 22px;
+    list-style: none;
+}
+
+.privacy-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-color);
+    font-size: 13px;
+}
+
+/* CHECKMARK ONLY */
+
+.privacy-list li > span:first-child {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--card-color);
+    color: var(--accent-color);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* PRIVACY LIST TEXT */
+
+.privacy-list li > span:last-child {
+    flex: 1;
+    min-width: 0;
+    display: block;
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.privacy-content .privacy-notice {
+    padding: 14px;
+    border-left: 3px solid var(--warning-color);
+    background-color: var(--card-color);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   11. REPORTING AND SUPPORT
+========================================= */
+
+.reporting-section {
+    background-color: var(--background-color);
+}
+
+.reporting-content {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.reporting-content h2 {
+    margin-bottom: 18px;
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.reporting-content > p {
+    margin-bottom: 18px;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.reporting-content .btn {
+    margin-top: 8px;
+}
+
+.reporting-content .reporting-notice {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   12. EMERGENCY DISCLAIMER
+========================================= */
+
+.emergency-section {
+    padding: 40px 0;
+    background-color: #FEF2F2;
+    border-top: 1px solid #FECACA;
+    border-bottom: 1px solid #FECACA;
+}
+
+.emergency-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+}
+
+.emergency-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #FEE2E2;
+    color: #DC2626;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.emergency-content h2 {
+    margin-bottom: 10px;
+    color: #991B1B;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.emergency-content p {
+    margin-bottom: 10px;
+    color: #7F1D1D;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   13. CALL TO ACTION
+========================================= */
+
+.safety-cta-section {
+    padding: 70px 0;
+    background-color: var(--secondary-color);
+}
+
+.safety-cta-container {
+    text-align: center;
+}
+
+.safety-cta-container h2 {
+    max-width: 750px;
+    margin: 0 auto 15px;
+    color: #FFFFFF;
+    font-size: 31px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.safety-cta-container p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #DCE6F2;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+    padding: 50px 0 35px;
+}
+
+.footer-brand {
+    max-width: 300px;
+}
+
+.footer-brand p {
+    margin-top: 15px;
+    color: var(--muted-color);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    margin-bottom: 5px;
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.footer-links a {
+    color: var(--muted-color);
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    padding: 20px 0;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: var(--muted-color);
+    font-size: 12px;
+}
+
+.footer-disclaimer {
+    margin-top: 7px;
+    font-size: 11px !important;
+}
+
+
+/* =========================================
+   15. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .header-container {
+        gap: 15px;
+    }
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .safety-intro-container,
+    .privacy-container {
+        gap: 35px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .safety-hero {
+        padding: 70px 0;
+    }
+
+    .page-heading h1 {
+        font-size: 38px;
+    }
+
+    .safety-intro-container,
+    .privacy-container {
+        grid-template-columns: 1fr;
+    }
+
+    .safety-intro-visual {
+        height: 350px;
+    }
+
+    .privacy-visual {
+        height: 350px;
+    }
+
+    .verification-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .guidelines-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .header-container {
+        justify-content: space-between;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 25px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+
+    .header-actions .btn {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .theme-toggle {
+        width: 34px;
+        height: 34px;
+    }
+
+    .main-nav {
+        gap: 12px 18px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .safety-hero {
+        padding: 55px 0;
+    }
+
+    .page-heading h1 {
+        font-size: 31px;
+    }
+
+    .page-heading p {
+        font-size: 13px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .safety-intro-content h2,
+    .privacy-content h2,
+    .reporting-content h2 {
+        font-size: 27px;
+    }
+
+    .safety-intro-visual,
+    .privacy-visual {
+        height: 260px;
+    }
+
+    .verification-grid,
+    .guidelines-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .verification-card,
+    .guideline-card {
+        padding: 25px 20px;
+    }
+
+    .emergency-section {
+        padding: 30px 0;
+    }
+
+    .emergency-container {
+        gap: 15px;
+    }
+
+    .emergency-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .emergency-content h2 {
+        font-size: 18px;
+    }
+
+    .emergency-content p {
+        font-size: 12px;
+    }
+
+    .safety-cta-section {
+        padding: 55px 0;
+    }
+
+    .safety-cta-container h2 {
+        font-size: 26px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .header-actions .btn {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    .emergency-container {
+        flex-direction: column;
+    }
+
+}
+
+
+/* =========================================
+   16. DARK MODE - SAFETY CTA
+========================================= */
+
+[data-theme="dark"] .safety-cta-section {
+    background: #1E293B;
+    color: #F1F5F9;
+}
+
+[data-theme="dark"] .safety-cta-section h1,
+[data-theme="dark"] .safety-cta-section h2,
+[data-theme="dark"] .safety-cta-section h3 {
+    color: #F1F5F9;
+}
+
+[data-theme="dark"] .safety-cta-section p {
+    color: #CBD5E1;
+}
+
+
+/* ========================================
+   17. LANGUAGE SELECTOR
+======================================== */
+
+.language-switcher {
+    padding: 9px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--card-color);
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-switcher:focus {
+    border-color: var(--primary-color);
+}

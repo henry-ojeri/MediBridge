@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Communicate with healthcare professionals through MediBridge.">
+
+    <title>Messages | MediBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/messages.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/messages.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="professionals.html">Find Professionals</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="messages.html" class="active">Messages</a>
+            </nav>
+
+            <select class="language-switcher" id="language-switcher" aria-label="Select language">
+                <option value="en">English</option>
+                <option value="ha">Hausa</option>
+                <option value="ig">Igbo</option>
+                <option value="yo">Yoruba</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+            </select>
+
+            <div class="header-actions">
+
+                <button class="theme-toggle" id="theme-toggle"
+                    aria-label="Switch to dark mode">
+                    ☾
+                </button>
+
+                <a href="login.html" class="logout-button">Log Out</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MESSAGES SECTION -->
+
+    <main class="messages-section">
+
+        <div class="container">
+
+            <div class="messages-heading">
+                <h1>Messages</h1>
+                <p>Communicate with your healthcare professionals.</p>
+            </div>
+
+
+            <div class="messages-container">
+
+                <!-- CONVERSATION SIDEBAR -->
+
+                <aside class="conversation-sidebar">
+
+                    <div class="conversation-header">
+                        <h2>Conversations</h2>
+                        <span class="demo-label">Demo</span>
+                    </div>
+
+                    <div class="conversation-search">
+                        <input
+                            type="search"
+                            id="conversation-search"
+                            placeholder="Search conversations..."
+                            aria-label="Search conversations">
+                    </div>
+
+
+                    <div class="conversation-list">
+
+                        <!-- CONVERSATION ONE -->
+
+                        <button class="conversation-item active"
+                            data-conversation="daniel">
+
+                            <span class="conversation-avatar doctor-avatar">
+                                D
+                            </span>
+
+                            <span class="conversation-details">
+                                <strong>Dr Daniel Okafor</strong>
+                                <small>General Practitioner</small>
+                                <span class="last-message">
+                                    Please let me know how you feel.
+                                </span>
+                            </span>
+
+                            <span class="conversation-time">10:30 AM</span>
+
+                        </button>
+
+
+                        <!-- CONVERSATION TWO -->
+
+                        <button class="conversation-item"
+                            data-conversation="amaka">
+
+                            <span class="conversation-avatar nurse-avatar">
+                                A
+                            </span>
+
+                            <span class="conversation-details">
+                                <strong>Amaka Nwosu</strong>
+                                <small>Registered Nurse</small>
+                                <span class="last-message">
+                                    Thank you for reaching out.
+                                </span>
+                            </span>
+
+                            <span class="conversation-time">Yesterday</span>
+
+                        </button>
+
+
+                        <!-- CONVERSATION THREE -->
+
+                        <button class="conversation-item"
+                            data-conversation="esther">
+
+                            <span class="conversation-avatar specialist-avatar">
+                                E
+                            </span>
+
+                            <span class="conversation-details">
+                                <strong>Dr Esther Obi</strong>
+                                <small>Paediatrician</small>
+                                <span class="last-message">
+                                    I will be happy to assist.
+                                </span>
+                            </span>
+
+                            <span class="conversation-time">Monday</span>
+
+                        </button>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- CHAT AREA -->
+
+                <section class="chat-area" aria-label="Conversation">
+
+                    <div class="chat-header">
+
+                        <div class="chat-professional">
+
+                            <span class="conversation-avatar doctor-avatar"
+                                id="chat-avatar">
+                                D
+                            </span>
+
+                            <div>
+                                <h2 id="chat-name">Dr Daniel Okafor</h2>
+                                <p id="chat-specialty">General Practitioner</p>
+                            </div>
+
+                        </div>
+
+                        <span class="chat-demo-status">
+                            Demo Conversation
+                        </span>
+
+                    </div>
+
+
+                    <!-- MESSAGES -->
+
+                    <div class="chat-messages" id="chat-messages"
+                        aria-live="polite">
+
+                        <div class="message-date">
+                            Today
+                        </div>
+
+                        <div class="message received">
+                            <p>Good morning. How can I assist you today?</p>
+                            <span>10:15 AM</span>
+                        </div>
+
+                        <div class="message sent">
+                            <p>Good morning, Doctor. I wanted to ask about a recent headache I've been experiencing.</p>
+                            <span>10:20 AM</span>
+                        </div>
+
+                        <div class="message received">
+                            <p>I'm sorry to hear that. Can you tell me how long you have been experiencing it?</p>
+                            <span>10:25 AM</span>
+                        </div>
+
+                        <div class="message sent">
+                            <p>It started yesterday evening.</p>
+                            <span>10:28 AM</span>
+                        </div>
+
+                        <div class="message received">
+                            <p>Please let me know how you feel.</p>
+                            <span>10:30 AM</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- MESSAGE INPUT -->
+
+                    <form class="message-form" id="message-form">
+
+                        <label for="message-input" class="visually-hidden">
+                            Type your message
+                        </label>
+
+                        <input
+                            type="text"
+                            id="message-input"
+                            placeholder="Type a message..."
+                            autocomplete="off"
+                            required>
+
+                        <button type="submit" class="send-button">
+                            Send
+                        </button>
+
+                    </form>
+
+                    <p class="message-demo-notice">
+                        This is a frontend demonstration. Messages are not
+                        delivered to real healthcare professionals or saved
+                        to a server.
+                    </p>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p>
+                        Healthcare, Closer to You.
+                        Connecting people with healthcare professionals
+                        through accessible healthcare services.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="professionals.html">Find Professionals</a>
+                    <a href="how-it-works.html">How It Works</a>
+                    <a href="safety.html">Safety</a>
+                </div>
+
+
+                <div class="footer-links">
+                    <h3>For Patients</h3>
+                    <a href="login.html">Patient Login</a>
+                    <a href="register.html">Create an Account</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="messages.html">Messages</a>
+                </div>
+
+
+                <div class="footer-links">
+                    <h3>For Professionals</h3>
+                    <a href="professional-register.html">Join MediBridge</a>
+                </div>
+
+
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MediBridge. All rights reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

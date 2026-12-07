@@ -1,0 +1,813 @@
+
+/* =========================================
+   MEDIBRIDGE
+   TERMS OF USE PAGE
+   STANDALONE STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. COLOUR VARIABLES
+========================================= */
+
+:root {
+    --primary-color: #2563EB;
+    --secondary-color: #16324F;
+    --accent-color: #0F9D8A;
+
+    --background-color: #FFFFFF;
+    --surface-color: #F5F8FC;
+    --card-color: #FFFFFF;
+
+    --text-color: #1E293B;
+    --muted-color: #64748B;
+    --border-color: #E2E8F0;
+
+    --success-color: #15803D;
+    --warning-color: #D97706;
+    --danger-color: #DC2626;
+
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+
+    --container-width: 1200px;
+}
+
+
+/* DARK MODE */
+
+[data-theme="dark"] {
+    --primary-color: #3B82F6;
+    --secondary-color: #F1F5F9;
+    --accent-color: #2DD4BF;
+
+    --background-color: #0F172A;
+    --surface-color: #1E293B;
+    --card-color: #1E293B;
+
+    --text-color: #F1F5F9;
+    --muted-color: #94A3B8;
+    --border-color: #334155;
+
+    --success-color: #4ADE80;
+    --warning-color: #FBBF24;
+    --danger-color: #F87171;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.15);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================
+   2. GENERAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+
+/* =========================================
+   3. HEADER AND NAVIGATION
+========================================= */
+
+.site-header {
+    background-color: var(--background-color);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+.header-container {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    white-space: nowrap;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.brand-highlight {
+    color: var(--primary-color);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-nav a {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted-color);
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--primary-color);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    cursor: pointer;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================
+   4. BUTTONS AND LINKS
+========================================= */
+
+.btn {
+    min-height: 44px;
+    padding: 11px 20px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border: 1px solid var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #1D4ED8;
+    border-color: #1D4ED8;
+}
+
+.btn-outline {
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    background-color: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+.btn-light {
+    background-color: #FFFFFF;
+    color: #16324F;
+    border: 1px solid #FFFFFF;
+}
+
+.btn-light:hover {
+    background-color: #E2E8F0;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--accent-color);
+}
+
+
+/* =========================================
+   5. PAGE HEADING
+========================================= */
+
+.page-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+}
+
+.page-heading h1 {
+    font-size: 46px;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
+
+.page-heading h1 span {
+    color: var(--primary-color);
+}
+
+.page-heading p {
+    color: var(--muted-color);
+    font-size: 15px;
+}
+
+.terms-updated {
+    margin-top: 22px;
+    font-size: 12px !important;
+    color: var(--muted-color);
+}
+
+
+/* =========================================
+   6. TERMS HERO
+========================================= */
+
+.terms-hero {
+    background-color: var(--surface-color);
+    padding: 90px 0 85px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+/* =========================================
+   7. TERMS PAGE LAYOUT
+========================================= */
+
+.terms-section {
+    padding: 85px 0;
+}
+
+.terms-container {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 65px;
+    align-items: start;
+}
+
+
+/* TERMS SIDEBAR */
+
+.terms-sidebar {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 25px 20px;
+    position: sticky;
+    top: 110px;
+}
+
+.terms-sidebar h3 {
+    color: var(--secondary-color);
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.terms-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.terms-navigation a {
+    display: block;
+    padding: 9px 10px;
+    border-radius: 6px;
+    color: var(--muted-color);
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.terms-navigation a:hover {
+    background-color: var(--background-color);
+    color: var(--primary-color);
+}
+
+
+/* =========================================
+   8. TERMS CONTENT
+========================================= */
+
+.terms-content {
+    min-width: 0;
+}
+
+.terms-item {
+    padding-bottom: 35px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid var(--border-color);
+    scroll-margin-top: 110px;
+}
+
+.terms-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.terms-item h2 {
+    color: var(--secondary-color);
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.terms-item p {
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.terms-item p:last-child {
+    margin-bottom: 0;
+}
+
+.terms-item ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 18px 0;
+    padding-left: 22px;
+    list-style: disc;
+}
+
+.terms-item li {
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.8;
+    padding-left: 5px;
+}
+
+.terms-item li::marker {
+    color: var(--primary-color);
+}
+
+
+/* =========================================
+   9. TERMS NOTICE
+========================================= */
+
+.terms-notice {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--warning-color);
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin-top: 22px;
+}
+
+.terms-notice strong {
+    display: block;
+    color: var(--secondary-color);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.terms-notice p {
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.terms-notice p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   10. TERMS CTA
+========================================= */
+
+.terms-cta-section {
+    padding: 75px 0;
+    background-color: var(--secondary-color);
+}
+
+.terms-cta-container {
+    text-align: center;
+    max-width: 750px;
+}
+
+.terms-cta-container h2 {
+    color: #FFFFFF;
+    font-size: 30px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.terms-cta-container p {
+    color: #CBD5E1;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+    padding-top: 65px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    padding-bottom: 45px;
+}
+
+.footer-brand {
+    max-width: 250px;
+}
+
+.footer-brand p {
+    color: var(--muted-color);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 75px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h4 {
+    color: var(--secondary-color);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.footer-column a {
+    color: var(--muted-color);
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border-color);
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: var(--muted-color);
+    font-size: 11px;
+}
+
+.footer-disclaimer {
+    text-align: right;
+    max-width: 450px;
+}
+
+
+/* =========================================
+   12. RESPONSIVE DESIGN
+========================================= */
+
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1050px) {
+
+    .header-container {
+        gap: 18px;
+    }
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .terms-container {
+        grid-template-columns: 230px 1fr;
+        gap: 40px;
+    }
+
+    .footer-links {
+        gap: 45px;
+    }
+
+}
+
+
+/* TABLETS */
+
+@media (max-width: 800px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-top: 10px;
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .terms-hero {
+        padding: 75px 0;
+    }
+
+    .page-heading h1 {
+        font-size: 38px;
+    }
+
+    .terms-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .terms-sidebar {
+        position: static;
+    }
+
+    .terms-navigation {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px 12px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-links {
+        justify-content: space-between;
+    }
+
+}
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .header-container {
+        gap: 12px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .brand-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 27px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .header-actions .btn {
+        min-height: 38px;
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+
+    .theme-toggle {
+        width: 34px;
+        height: 34px;
+    }
+
+    .main-nav {
+        justify-content: flex-start;
+        gap: 15px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding: 10px 0 5px;
+    }
+
+    .main-nav a {
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .terms-hero {
+        padding: 65px 0;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .page-heading p {
+        font-size: 13px;
+    }
+
+    .terms-section {
+        padding: 60px 0;
+    }
+
+    .terms-sidebar {
+        padding: 20px 15px;
+    }
+
+    .terms-navigation {
+        grid-template-columns: 1fr;
+    }
+
+    .terms-item h2 {
+        font-size: 19px;
+    }
+
+    .terms-item p,
+    .terms-item li {
+        font-size: 12px;
+    }
+
+    .terms-cta-container h2 {
+        font-size: 24px;
+    }
+
+    .terms-cta-container p {
+        font-size: 12px;
+    }
+
+    .footer-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-disclaimer {
+        text-align: left;
+    }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 380px) {
+
+    .header-actions .btn-outline {
+        display: none;
+    }
+
+    .page-heading h1 {
+        font-size: 28px;
+    }
+
+    .terms-item h2 {
+        font-size: 18px;
+    }
+
+}
+
+/* =========================================
+   DARK MODE - TERMS CTA
+========================================= */
+
+[data-theme="dark"] .terms-cta-section {
+    background: #1E293B;
+    color: #F1F5F9;
+}
+
+[data-theme="dark"] .terms-cta-section h1,
+[data-theme="dark"] .terms-cta-section h2,
+[data-theme="dark"] .terms-cta-section h3 {
+    color: #F1F5F9;
+}
+
+[data-theme="dark"] .terms-cta-section p {
+    color: #CBD5E1;
+}
+
+/* ========================================
+   LANGUAGE SELECTOR
+======================================== */
+
+.language-switcher {
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-switcher:focus {
+    border-color: var(--primary);
+}

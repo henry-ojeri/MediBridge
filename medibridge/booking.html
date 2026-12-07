@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Book an appointment with a healthcare professional through MediBridge.">
+
+    <title>Book an Appointment | MediBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/booking.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/booking.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html" data-translate="bookingHome">Home</a>
+                <a href="professionals.html" data-translate="bookingFindProfessionals">Find Professionals</a>
+                <a href="dashboard.html" data-translate="bookingDashboard">Dashboard</a>
+                <a href="messages.html" data-translate="bookingMessages">Messages</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <select class="language-switcher" id="language-switcher" aria-label="Select language">
+                    <option value="en">English</option>
+                    <option value="ha">Hausa</option>
+                    <option value="ig">Igbo</option>
+                    <option value="yo">Yoruba</option>
+                    <option value="fr">French</option>
+                    <option value="es">Spanish</option>
+                </select>
+
+                <button class="theme-toggle" id="theme-toggle"
+                    aria-label="Switch to dark mode">
+                    ☾
+                </button>
+
+                <a href="login.html" class="logout-button" data-translate="bookingLogout">Log Out</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- BOOKING SECTION -->
+
+    <main class="booking-section">
+
+        <div class="container">
+
+            <div class="booking-heading">
+
+                <span class="section-label" data-translate="bookingSectionLabel">
+                    APPOINTMENT BOOKING
+                </span>
+
+                <h1 data-translate="bookingTitle">Book Your Appointment</h1>
+
+                <p data-translate="bookingIntroduction">
+                    Choose a healthcare professional and schedule
+                    a consultation that works for you.
+                </p>
+
+            </div>
+
+
+            <div class="booking-layout">
+
+
+                <!-- BOOKING FORM -->
+
+                <section class="booking-card">
+
+                    <div class="booking-card-heading">
+
+                        <h2 data-translate="bookingAppointmentDetails">
+                            Appointment Details
+                        </h2>
+
+                        <p data-translate="bookingFormIntroduction">
+                            Complete the form below to submit
+                            your appointment request.
+                        </p>
+
+                    </div>
+
+
+                    <form id="booking-form">
+
+
+                        <!-- PROFESSIONAL -->
+
+                        <div class="form-group">
+
+                            <label for="professional" data-translate="bookingSelectProfessional">
+                                Select Healthcare Professional
+                            </label>
+
+                            <select id="professional" name="professional" required>
+
+                                <option value="" data-translate="bookingChooseProfessional">
+                                    Choose a professional
+                                </option>
+
+                                <option value="Dr Daniel Okafor" data-translate="bookingDrDaniel">
+                                    Dr Daniel Okafor - General Practitioner
+                                </option>
+
+                                <option value="Amaka Nwosu" data-translate="bookingAmaka">
+                                    Amaka Nwosu - Registered Nurse
+                                </option>
+
+                                <option value="Dr Esther Obi" data-translate="bookingDrEsther">
+                                    Dr Esther Obi - Paediatrician
+                                </option>
+
+                                <option value="Dr Michael Eze" data-translate="bookingDrMichael">
+                                    Dr Michael Eze - Cardiologist
+                                </option>
+
+                                <option value="Grace Adeyemi" data-translate="bookingGrace">
+                                    Grace Adeyemi - Home Healthcare Nurse
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- CONSULTATION TYPE -->
+
+                        <div class="form-group">
+
+                            <label for="consultation-type" data-translate="bookingConsultationType">
+                                Consultation Type
+                            </label>
+
+                            <select id="consultation-type"
+                                name="consultation-type" required>
+
+                                <option value="" data-translate="bookingChooseConsultation">
+                                    Choose consultation type
+                                </option>
+
+                                <option value="Online Consultation" data-translate="bookingOnline">
+                                    Online Consultation
+                                </option>
+
+                                <option value="Home Visit" data-translate="bookingHomeVisit">
+                                    Home Visit
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- APPOINTMENT DATE -->
+
+                        <div class="form-group">
+
+                            <label for="appointment-date" data-translate="bookingDate">
+                                Appointment Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="appointment-date"
+                                name="appointment-date"
+                                required>
+
+                        </div>
+
+
+                        <!-- APPOINTMENT TIME -->
+
+                        <div class="form-group">
+
+                            <label for="appointment-time" data-translate="bookingPreferredTime">
+                                Preferred Time
+                            </label>
+
+                            <select id="appointment-time"
+                                name="appointment-time" required>
+
+                                <option value="" data-translate="bookingChooseTime">
+                                    Choose a preferred time
+                                </option>
+
+                                <option value="9:00 AM">9:00 AM</option>
+                                <option value="10:00 AM">10:00 AM</option>
+                                <option value="11:00 AM">11:00 AM</option>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="1:00 PM">1:00 PM</option>
+                                <option value="2:00 PM">2:00 PM</option>
+                                <option value="3:00 PM">3:00 PM</option>
+                                <option value="4:00 PM">4:00 PM</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- PATIENT PHONE -->
+
+                        <div class="form-group">
+
+                            <label for="patient-phone" data-translate="bookingPhone">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="patient-phone"
+                                name="patient-phone"
+                                placeholder="Enter your phone number"
+                                data-translate-placeholder="bookingPhonePlaceholder"
+                                required>
+
+                        </div>
+
+
+                        <!-- HOME ADDRESS -->
+
+                        <div class="form-group" id="home-address-group">
+
+                            <label for="home-address" data-translate="bookingHomeAddress">
+                                Home Address
+                            </label>
+
+                            <textarea
+                                id="home-address"
+                                name="home-address"
+                                rows="3"
+                                placeholder="Enter your full home address for a home visit"
+                                data-translate-placeholder="bookingAddressPlaceholder"></textarea>
+
+                            <small data-translate="bookingAddressRequired">
+                                Required only when selecting a home visit.
+                            </small>
+
+                        </div>
+
+
+                        <!-- APPOINTMENT REASON -->
+
+                        <div class="form-group">
+
+                            <label for="appointment-reason" data-translate="bookingReason">
+                                Reason for Appointment
+                            </label>
+
+                            <textarea
+                                id="appointment-reason"
+                                name="appointment-reason"
+                                rows="4"
+                                placeholder="Briefly describe why you need this appointment..."
+                                data-translate-placeholder="bookingReasonPlaceholder"
+                                required></textarea>
+
+                        </div>
+
+
+                        <!-- SUBMIT -->
+
+                        <button type="submit" class="booking-submit" data-translate="bookingSubmit">
+                            Submit Booking Request
+                        </button>
+
+
+                        <div id="booking-message"
+                            class="booking-message"
+                            aria-live="polite">
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- BOOKING INFORMATION -->
+
+                <aside class="booking-information">
+
+                    <div class="information-card">
+
+                        <h2 data-translate="bookingHowWorks">How Booking Works</h2>
+
+                        <div class="information-step">
+
+                            <span class="step-number">1</span>
+
+                            <div>
+
+                                <h3 data-translate="bookingChooseProfessionalStep">
+                                    Choose a Professional
+                                </h3>
+
+                                <p data-translate="bookingChooseProfessionalText">
+                                    Select the healthcare professional
+                                    you want to consult.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="information-step">
+
+                            <span class="step-number">2</span>
+
+                            <div>
+
+                                <h3 data-translate="bookingScheduleStep">
+                                    Select Your Schedule
+                                </h3>
+
+                                <p data-translate="bookingScheduleText">
+                                    Choose your preferred appointment
+                                    date and time.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="information-step">
+
+                            <span class="step-number">3</span>
+
+                            <div>
+
+                                <h3 data-translate="bookingSubmitStep">
+                                    Submit Your Request
+                                </h3>
+
+                                <p data-translate="bookingSubmitText">
+                                    Send your appointment details
+                                    for professional review.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="information-step">
+
+                            <span class="step-number">4</span>
+
+                            <div>
+
+                                <h3 data-translate="bookingConfirmationStep">
+                                    Receive Confirmation
+                                </h3>
+
+                                <p data-translate="bookingConfirmationText">
+                                    In a real booking system, the
+                                    professional would review and
+                                    respond to your request.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="booking-notice">
+
+                        <h3 data-translate="bookingImportantNotice">
+                            Important Notice
+                        </h3>
+
+                        <p data-translate="bookingDemoNotice">
+                            This booking page is a frontend demonstration.
+                            Submitting this form does not create a real
+                            appointment or contact a healthcare professional.
+                        </p>
+
+                    </div>
+
+
+                    <div class="booking-help">
+
+                        <h3 data-translate="bookingNeedHelp">Need Help?</h3>
+
+                        <p data-translate="bookingHelpText">
+                            If you have questions about using MediBridge,
+                            visit our contact page.
+                        </p>
+
+                        <a href="contact.html" data-translate="bookingContact">
+                            Contact Us
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p data-translate="bookingFooterDescription">
+                        Healthcare, Closer to You.
+                        Connecting people with healthcare professionals
+                        through accessible healthcare services.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="bookingExplore">Explore</h3>
+
+                    <a href="professionals.html" data-translate="bookingFindProfessionals">
+                        Find Professionals
+                    </a>
+
+                    <a href="how-it-works.html" data-translate="bookingHowItWorks">
+                        How It Works
+                    </a>
+
+                    <a href="safety.html" data-translate="bookingSafety">
+                        Safety
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="bookingForPatients">For Patients</h3>
+
+                    <a href="login.html" data-translate="bookingPatientLogin">
+                        Patient Login
+                    </a>
+
+                    <a href="register.html" data-translate="bookingCreateAccount">
+                        Create an Account
+                    </a>
+
+                    <a href="dashboard.html" data-translate="bookingDashboard">
+                        Dashboard
+                    </a>
+
+                    <a href="messages.html" data-translate="bookingMessages">
+                        Messages
+                    </a>
+
+                    <a href="booking.html" data-translate="bookingBookAppointment">
+                        Book an Appointment
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="bookingForProfessionals">
+                        For Professionals
+                    </h3>
+
+                    <a href="professional-register.html" data-translate="bookingJoin">
+                        Join MediBridge
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="bookingSupport">Support</h3>
+
+                    <a href="contact.html" data-translate="bookingContact">
+                        Contact Us
+                    </a>
+
+                    <a href="privacy.html" data-translate="bookingPrivacy">
+                        Privacy Policy
+                    </a>
+
+                    <a href="terms.html" data-translate="bookingTerms">
+                        Terms of Service
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p data-translate="bookingCopyright">
+                    &copy; 2026 MediBridge. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

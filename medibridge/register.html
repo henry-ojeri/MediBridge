@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Create your MediBridge patient account to connect with healthcare professionals.">
+
+    <title>Create Patient Account | MediBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/register.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/register.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+
+                <a href="index.html" data-translate="home">
+                    Home
+                </a>
+
+                <a href="professionals.html" data-translate="findProfessionals">
+                    Find Professionals
+                </a>
+
+                <a href="how-it-works.html" data-translate="howItWorks">
+                    How It Works
+                </a>
+
+                <a href="safety.html" data-translate="safety">
+                    Safety
+                </a>
+
+                <a href="contact.html" data-translate="contact">
+                    Contact
+                </a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <select class="language-switcher" id="language-switcher"
+                    aria-label="Select language">
+
+                    <option value="en">English</option>
+                    <option value="ha">Hausa</option>
+                    <option value="ig">Igbo</option>
+                    <option value="yo">Yoruba</option>
+                    <option value="fr">French</option>
+                    <option value="es">Spanish</option>
+
+                </select>
+
+                <button
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                    ◐
+                </button>
+
+                <a href="login.html" class="btn btn-outline"
+                    data-translate="patientLogin">
+                    Patient Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- REGISTRATION SECTION -->
+
+    <main>
+
+        <section class="register-section">
+
+            <div class="register-container">
+
+                <div class="register-intro">
+
+                    <span class="eyebrow" data-translate="patientAccount">
+                        PATIENT ACCOUNT
+                    </span>
+
+                    <h1 data-translate="registerHeroTitle">
+                        Create Your MediBridge Account
+                    </h1>
+
+                    <p data-translate="registerHeroDescription">
+                        Create an account to get started with MediBridge
+                        and connect with healthcare professionals.
+                    </p>
+
+                </div>
+
+
+                <!-- REGISTRATION CARD -->
+
+                <div class="register-card">
+
+                    <div class="register-card-heading">
+
+                        <h2 data-translate="createAccount">
+                            Create Account
+                        </h2>
+
+                        <p data-translate="registerFormDescription">
+                            Enter your details below to register.
+                        </p>
+
+                    </div>
+
+
+                    <form id="patient-register-form">
+
+                        <!-- PERSONAL INFORMATION -->
+
+                        <div class="form-section">
+
+                            <h3 data-translate="personalInformation">
+                                Personal Information
+                            </h3>
+
+                            <div class="form-group">
+
+                                <label for="full-name" data-translate="fullName">
+                                    Full Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="full-name"
+                                    name="fullName"
+                                    placeholder="Enter your full name"
+                                    data-translate-placeholder="enterFullName"
+                                    autocomplete="name"
+                                    required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="register-email" data-translate="emailAddress">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="register-email"
+                                    name="email"
+                                    placeholder="Enter your email address"
+                                    data-translate-placeholder="enterEmailAddress"
+                                    autocomplete="email"
+                                    required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="phone-number" data-translate="phoneNumber">
+                                    Phone Number
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone-number"
+                                    name="phone"
+                                    placeholder="e.g. 08012345678"
+                                    data-translate-placeholder="enterPhoneNumber"
+                                    autocomplete="tel"
+                                    required>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ACCOUNT SECURITY -->
+
+                        <div class="form-section">
+
+                            <h3 data-translate="accountSecurity">
+                                Account Security
+                            </h3>
+
+                            <div class="form-group">
+
+                                <label for="register-password" data-translate="password">
+                                    Password
+                                </label>
+
+                                <div class="password-wrapper">
+
+                                    <input
+                                        type="password"
+                                        id="register-password"
+                                        name="password"
+                                        placeholder="Create a password"
+                                        data-translate-placeholder="createPassword"
+                                        autocomplete="new-password"
+                                        required>
+
+                                    <button
+                                        type="button"
+                                        class="password-toggle"
+                                        id="password-toggle"
+                                        data-translate="showPassword">
+                                        Show
+                                    </button>
+
+                                </div>
+
+                                <small data-translate="passwordRequirement">
+                                    Use at least 8 characters.
+                                </small>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="confirm-password" data-translate="confirmPassword">
+                                    Confirm Password
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="confirm-password"
+                                    name="confirmPassword"
+                                    placeholder="Enter your password again"
+                                    data-translate-placeholder="confirmYourPassword"
+                                    autocomplete="new-password"
+                                    required>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- TERMS AND CONDITIONS -->
+
+                        <div class="form-terms">
+
+                            <label class="checkbox-label">
+
+                                <input
+                                    type="checkbox"
+                                    id="agree-terms"
+                                    name="agreeTerms"
+                                    required>
+
+                                <span>
+                                    <span data-translate="agreeToThe">
+                                        I agree to the
+                                    </span>
+
+                                    <a href="terms.html" data-translate="termsOfService">
+                                        Terms of Service
+                                    </a>
+
+                                    <span data-translate="andAcknowledgeThe">
+                                        and acknowledge the
+                                    </span>
+
+                                    <a href="privacy.html" data-translate="privacyPolicy">
+                                        Privacy Policy
+                                    </a>.
+
+                                </span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- SUBMIT -->
+
+                        <button
+                            type="submit"
+                            class="register-button"
+                            data-translate="createAccount">
+                            Create Account
+                        </button>
+
+
+                        <p
+                            id="register-message"
+                            class="register-message"
+                            aria-live="polite">
+                        </p>
+
+                    </form>
+
+
+                    <div class="login-prompt">
+
+                        <p>
+                            <span data-translate="alreadyHaveAccount">
+                                Already have an account?
+                            </span>
+
+                            <a href="login.html" data-translate="logIn">
+                                Log in
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DEMO NOTICE -->
+
+                <div class="register-demo-notice">
+
+                    <p>
+                        <strong data-translate="demoNotice">
+                            Demo Notice:
+                        </strong>
+
+                        <span data-translate="registerDemoDescription">
+                            Patient registration is currently a frontend
+                            demonstration. Account details are not saved
+                            or sent to a server.
+                        </span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p data-translate="healthcareCloserToYou">
+                        Healthcare, Closer to You.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="explore">
+                        Explore
+                    </h3>
+
+                    <a href="index.html" data-translate="home">
+                        Home
+                    </a>
+
+                    <a href="professionals.html" data-translate="findProfessionals">
+                        Find Professionals
+                    </a>
+
+                    <a href="how-it-works.html" data-translate="howItWorks">
+                        How It Works
+                    </a>
+
+                    <a href="safety.html" data-translate="safetyFooter">
+                        Safety & Trust
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="forPatients">
+                        For Patients
+                    </h3>
+
+                    <a href="login.html" data-translate="patientLogin">
+                        Patient Login
+                    </a>
+
+                    <a href="register.html" data-translate="createAccount">
+                        Create an Account
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="forProfessionals">
+                        For Professionals
+                    </h3>
+
+                    <a href="professional-register.html"
+                        data-translate="joinAsProfessional">
+                        Join as a Professional
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="support">
+                        Support
+                    </h3>
+
+                    <a href="contact.html" data-translate="contactUs">
+                        Contact Us
+                    </a>
+
+                    <a href="privacy.html" data-translate="privacyPolicy">
+                        Privacy Policy
+                    </a>
+
+                    <a href="terms.html" data-translate="termsOfService">
+                        Terms of Service
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 MediBridge.
+                    <span data-translate="allRightsReserved">
+                        All rights reserved.
+                    </span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

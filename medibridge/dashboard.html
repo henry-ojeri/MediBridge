@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Manage your MediBridge patient account and view your healthcare activity.">
+
+    <title data-translate="dashboardPageTitle">Patient Dashboard | MediBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/dashboard.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html" data-translate="dashboardHome">Home</a>
+                <a href="professionals.html" data-translate="dashboardFindProfessionals">Find Professionals</a>
+                <a href="how-it-works.html" data-translate="dashboardHowItWorks">How It Works</a>
+                <a href="safety.html" data-translate="dashboardSafety">Safety</a>
+            </nav>
+
+            <select class="language-switcher" id="language-switcher" aria-label="Select language">
+                <option value="en">English</option>
+                <option value="ha">Hausa</option>
+                <option value="ig">Igbo</option>
+                <option value="yo">Yoruba</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+            </select>
+
+            <div class="header-actions">
+
+                <button
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                    ◐
+                </button>
+
+                <a href="login.html" class="logout-button" data-translate="dashboardLogout">
+                    Log Out
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN DASHBOARD -->
+
+    <main class="dashboard-section">
+
+        <div class="container dashboard-container">
+
+            <!-- WELCOME SECTION -->
+
+            <section class="dashboard-welcome">
+
+                <div>
+
+                    <span class="eyebrow" data-translate="dashboardPageTitle">
+                        PATIENT DASHBOARD
+                    </span>
+
+                    <h1 data-translate="dashboardWelcome">
+                        Welcome back, Henry!
+                    </h1>
+
+                    <p data-translate="dashboardWelcomeDescription">
+                        Here's an overview of your MediBridge account and healthcare activity.
+                    </p>
+
+                </div>
+
+                <a href="professionals.html" class="find-professional-button" data-translate="dashboardFindProfessional">
+                    Find a Professional
+                </a>
+
+            </section>
+
+
+            <!-- DASHBOARD CONTENT -->
+
+            <div class="dashboard-layout">
+
+
+                <!-- SIDEBAR -->
+
+                <aside class="dashboard-sidebar">
+
+                    <div class="patient-profile">
+
+                        <div class="patient-avatar">
+                            H
+                        </div>
+
+                        <h2>Henry Ojeri</h2>
+
+                        <p data-translate="dashboardPatientAccount">Patient Account</p>
+
+                        <span class="account-status" data-translate="dashboardDemoAccount">
+                            Demo Account
+                        </span>
+
+                    </div>
+
+
+                    <nav class="dashboard-navigation" aria-label="Dashboard navigation">
+
+                        <a href="#overview" class="active">
+                            <span>▦</span>
+                            <span data-translate="dashboardOverview">Overview</span>
+                        </a>
+
+                        <a href="#appointments">
+                            <span>▣</span>
+                            <span data-translate="dashboardAppointments">Appointments</span>
+                        </a>
+
+                        <a href="#history">
+                            <span>◷</span>
+                            <span data-translate="dashboardAppointmentHistory">Appointment History</span>
+                        </a>
+
+                        <a href="#profile">
+                            <span>♙</span>
+                            <span data-translate="dashboardMyProfile">My Profile</span>
+                        </a>
+
+                        <a href="#settings">
+                            <span>⚙</span>
+                            <span data-translate="dashboardAccountSettings">Account Settings</span>
+                        </a>
+
+                    </nav>
+
+                </aside>
+
+
+                <!-- MAIN CONTENT -->
+
+                <div class="dashboard-main">
+
+
+                    <!-- OVERVIEW -->
+
+                    <section class="dashboard-overview" id="overview">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h2 data-translate="dashboardAccountOverview">Account Overview</h2>
+
+                                <p data-translate="dashboardOverviewDescription">
+                                    A quick look at your healthcare activity.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="overview-grid">
+
+                            <div class="overview-card">
+
+                                <div class="overview-icon blue">
+                                    ▣
+                                </div>
+
+                                <div>
+                                    <p data-translate="dashboardTotalAppointments">Total Appointments</p>
+                                    <h3>03</h3>
+                                </div>
+
+                            </div>
+
+
+                            <div class="overview-card">
+
+                                <div class="overview-icon green">
+                                    ✓
+                                </div>
+
+                                <div>
+                                    <p data-translate="dashboardCompleted">Completed</p>
+                                    <h3>02</h3>
+                                </div>
+
+                            </div>
+
+
+                            <div class="overview-card">
+
+                                <div class="overview-icon orange">
+                                    ◷
+                                </div>
+
+                                <div>
+                                    <p data-translate="dashboardUpcoming">Upcoming</p>
+                                    <h3>01</h3>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- UPCOMING APPOINTMENTS -->
+
+                    <section class="dashboard-panel" id="appointments">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h2 data-translate="dashboardUpcomingAppointments">Upcoming Appointments</h2>
+
+                                <p data-translate="dashboardAppointmentsDescription">
+                                    Your scheduled healthcare appointments.
+                                </p>
+                            </div>
+
+                            <a href="professionals.html" class="section-link" data-translate="dashboardFindProfessionals">
+                                Find Professionals
+                            </a>
+
+                        </div>
+
+
+                        <div class="appointment-card">
+
+                            <div class="appointment-date">
+
+                                <span data-translate="dashboardDecemberDate">DEC</span>
+                                <strong>12</strong>
+
+                            </div>
+
+
+                            <div class="appointment-details">
+
+                                <h3>Dr. Daniel Okafor</h3>
+
+                                <p data-translate="dashboardDanielSpecialty">General Practitioner</p>
+
+                                <div class="appointment-meta">
+
+                                    <span data-translate="dashboardOnlineConsultation">Online Consultation</span>
+
+                                    <span>10:00 AM</span>
+
+                                </div>
+
+                            </div>
+
+
+                            <span class="appointment-status" data-translate="dashboardDemoAppointment">
+                                Demo Appointment
+                            </span>
+
+                        </div>
+
+
+                        <p class="demo-note" data-translate="dashboardSampleAppointmentNote">
+                            This is sample appointment information. No real appointment has been booked.
+                        </p>
+
+                    </section>
+
+
+                    <!-- APPOINTMENT HISTORY -->
+
+                    <section class="dashboard-panel" id="history">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h2 data-translate="dashboardRecentAppointmentHistory">
+                                    Recent Appointment History
+                                </h2>
+
+                                <p data-translate="dashboardHistoryDescription">
+                                    A sample record of previous appointments.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="table-wrapper">
+
+                            <table>
+
+                                <thead>
+
+                                    <tr>
+                                        <th data-translate="dashboardProfessional">Professional</th>
+                                        <th data-translate="dashboardService">Service</th>
+                                        <th data-translate="dashboardDate">Date</th>
+                                        <th data-translate="dashboardStatus">Status</th>
+                                    </tr>
+
+                                </thead>
+
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>Amaka Nwosu</td>
+                                        <td data-translate="dashboardNursingCare">Nursing Care</td>
+                                        <td data-translate="dashboardNovember18Date">Nov 18, 2026</td>
+                                        <td>
+                                            <span class="history-status completed" data-translate="dashboardDemoStatus">
+                                                Demo
+                                            </span>
+                                        </td>
+                                    </tr>
+
+
+                                    <tr>
+                                        <td>Dr. Esther Obi</td>
+                                        <td data-translate="dashboardConsultation">Consultation</td>
+                                        <td data-translate="dashboardNovember10Date">Nov 10, 2026</td>
+                                        <td>
+                                            <span class="history-status completed" data-translate="dashboardDemoStatus">
+                                                Demo
+                                            </span>
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- PATIENT PROFILE -->
+
+                    <section class="dashboard-panel" id="profile">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h2 data-translate="dashboardMyProfile">My Profile</h2>
+
+                                <p data-translate="dashboardProfileDescription">
+                                    Your sample patient account information.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-information">
+
+                            <div class="profile-information-item">
+
+                                <span data-translate="dashboardFullName">Full Name</span>
+
+                                <strong>Henry Ojeri</strong>
+
+                            </div>
+
+
+                            <div class="profile-information-item">
+
+                                <span data-translate="dashboardEmailAddress">Email Address</span>
+
+                                <strong>henry@example.com</strong>
+
+                            </div>
+
+
+                            <div class="profile-information-item">
+
+                                <span data-translate="dashboardPhoneNumber">Phone Number</span>
+
+                                <strong>08000000000</strong>
+
+                            </div>
+
+
+                            <div class="profile-information-item">
+
+                                <span data-translate="dashboardAccountType">Account Type</span>
+
+                                <strong data-translate="dashboardPatient">Patient</strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <p class="demo-note" data-translate="dashboardPlaceholderNote">
+                            These are placeholder details for the dashboard demonstration. They are not connected to your registration form.
+                        </p>
+
+                    </section>
+
+
+                    <!-- ACCOUNT SETTINGS -->
+
+                    <section class="dashboard-panel" id="settings">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h2 data-translate="dashboardSettingsHeading">Account Settings</h2>
+
+                                <p data-translate="dashboardManagePreferences">
+                                    Manage your account preferences.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-list">
+
+                            <div class="settings-item">
+
+                                <div>
+                                    <h3 data-translate="dashboardProfileInformation">Profile Information</h3>
+
+                                    <p data-translate="dashboardReviewDetails">
+                                        Review your personal account details.
+                                    </p>
+                                </div>
+
+                                <span class="coming-soon" data-translate="dashboardComingSoon">
+                                    Coming Soon
+                                </span>
+
+                            </div>
+
+
+                            <div class="settings-item">
+
+                                <div>
+                                    <h3 data-translate="dashboardPasswordSecurity">Password & Security</h3>
+
+                                    <p data-translate="dashboardManageSecurity">
+                                        Manage your account security preferences.
+                                    </p>
+                                </div>
+
+                                <span class="coming-soon" data-translate="dashboardComingSoon">
+                                    Coming Soon
+                                </span>
+
+                            </div>
+
+
+                            <div class="settings-item">
+
+                                <div>
+                                    <h3 data-translate="dashboardNotifications">Notifications</h3>
+
+                                    <p data-translate="dashboardManageNotifications">
+                                        Manage your notification preferences.
+                                    </p>
+                                </div>
+
+                                <span class="coming-soon" data-translate="dashboardComingSoon">
+                                    Coming Soon
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p>
+                        Healthcare, Closer to You.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="dashboardExplore">Explore</h3>
+
+                    <a href="index.html" data-translate="dashboardHome">Home</a>
+                    <a href="professionals.html" data-translate="dashboardFindProfessionals">Find Professionals</a>
+                    <a href="how-it-works.html" data-translate="dashboardHowItWorks">How It Works</a>
+                    <a href="safety.html" data-translate="dashboardSafetyFooter">Safety & Trust</a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="dashboardForPatients">For Patients</h3>
+
+                    <a href="login.html" data-translate="dashboardPatientLogin">Patient Login</a>
+                    <a href="register.html" data-translate="dashboardCreateAccount">Create an Account</a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="dashboardForProfessionals">For Professionals</h3>
+
+                    <a href="professional-register.html" data-translate="dashboardJoinAsProfessional">
+                        Join as a Professional
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="dashboardSupport">Support</h3>
+
+                    <a href="contact.html" data-translate="dashboardContactUs">Contact Us</a>
+                    <a href="privacy.html" data-translate="dashboardPrivacyPolicy">Privacy Policy</a>
+                    <a href="terms.html" data-translate="dashboardTermsOfService">Terms of Service</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p data-translate="dashboardCopyright">
+                    &copy; 2026 MediBridge. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

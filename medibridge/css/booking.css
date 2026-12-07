@@ -1,0 +1,663 @@
+
+/* =========================================
+   MEDIBRIDGE
+   APPOINTMENT BOOKING PAGE
+========================================= */
+
+
+/* =========================================
+   1. COLOUR VARIABLES
+========================================= */
+
+:root {
+    --primary: #2563EB;
+    --secondary: #16324F;
+    --accent: #0F9D8A;
+
+    --background: #FFFFFF;
+    --surface: #F5F8FC;
+    --card: #FFFFFF;
+
+    --text: #1E293B;
+    --muted: #64748B;
+    --border: #E2E8F0;
+
+    --success: #15803D;
+    --danger: #DC2626;
+    --warning: #D97706;
+}
+
+[data-theme="dark"] {
+    --primary: #3B82F6;
+    --secondary: #F1F5F9;
+    --accent: #2DD4BF;
+
+    --background: #0F172A;
+    --surface: #1E293B;
+    --card: #1E293B;
+
+    --text: #F1F5F9;
+    --muted: #94A3B8;
+    --border: #334155;
+
+    --success: #4ADE80;
+    --danger: #F87171;
+    --warning: #FBBF24;
+}
+
+
+/* =========================================
+   2. GENERAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+.site-header {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--secondary);
+    white-space: nowrap;
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    background: var(--primary);
+    color: #FFFFFF;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.brand-highlight {
+    color: var(--primary);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--primary);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.logout-button {
+    padding: 9px 17px;
+    background: var(--primary);
+    color: #FFFFFF;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.logout-button:hover {
+    background: #1D4ED8;
+}
+
+
+/* =========================================
+   4. BOOKING SECTION
+========================================= */
+
+.booking-section {
+    padding: 65px 0 85px;
+    min-height: 800px;
+}
+
+.booking-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.booking-heading h1 {
+    font-size: 34px;
+    line-height: 1.3;
+    color: var(--secondary);
+    margin-bottom: 12px;
+}
+
+.booking-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   5. BOOKING LAYOUT
+========================================= */
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.8fr);
+    gap: 30px;
+    align-items: start;
+}
+
+
+/* =========================================
+   6. BOOKING CARD
+========================================= */
+
+.booking-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.booking-card-heading {
+    margin-bottom: 28px;
+}
+
+.booking-card-heading h2 {
+    font-size: 21px;
+    color: var(--secondary);
+    margin-bottom: 6px;
+}
+
+.booking-card-heading p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   7. FORM ELEMENTS
+========================================= */
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    font-size: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--muted);
+    opacity: 0.8;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group select option {
+    background: var(--card);
+    color: var(--text);
+}
+
+.form-group small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 7px;
+}
+
+
+/* =========================================
+   8. SUBMIT BUTTON
+========================================= */
+
+.booking-submit {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.booking-submit:hover {
+    background: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   9. BOOKING MESSAGE
+========================================= */
+
+.booking-message {
+    display: none;
+    padding: 13px 15px;
+    border-radius: 8px;
+    margin-top: 18px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.booking-message.success {
+    display: block;
+    background: rgba(21, 128, 61, 0.1);
+    color: var(--success);
+    border: 1px solid var(--success);
+}
+
+.booking-message.error {
+    display: block;
+    background: rgba(220, 38, 38, 0.08);
+    color: var(--danger);
+    border: 1px solid var(--danger);
+}
+
+
+/* =========================================
+   10. BOOKING INFORMATION
+========================================= */
+
+.booking-information {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.information-card,
+.booking-notice,
+.booking-help {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.information-card h2 {
+    color: var(--secondary);
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.information-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.information-step:last-child {
+    margin-bottom: 0;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.information-step h3 {
+    color: var(--secondary);
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.information-step p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   11. BOOKING NOTICE
+========================================= */
+
+.booking-notice {
+    background: rgba(217, 119, 6, 0.06);
+    border-color: var(--warning);
+}
+
+.booking-notice h3 {
+    color: var(--warning);
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.booking-notice p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   12. BOOKING HELP
+========================================= */
+
+.booking-help h3 {
+    color: var(--secondary);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.booking-help p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.booking-help a {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.booking-help a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+.site-footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 55px 0 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 35px;
+}
+
+.footer-brand p {
+    max-width: 270px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3 {
+    color: var(--secondary);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 11px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+/* =========================================
+   14. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-information {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .information-card {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .header-container {
+        justify-content: center;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .booking-section {
+        padding: 40px 0 55px;
+    }
+
+    .booking-heading h1 {
+        font-size: 27px;
+    }
+
+    .booking-card {
+        padding: 22px 17px;
+    }
+
+    .booking-information {
+        grid-template-columns: 1fr;
+    }
+
+    .information-card {
+        grid-column: auto;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .header-actions {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
+/* ========================================
+   LANGUAGE SELECTOR
+======================================== */
+
+.language-switcher {
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-switcher:focus {
+    border-color: var(--primary);
+}

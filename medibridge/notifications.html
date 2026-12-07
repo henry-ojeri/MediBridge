@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View your MediBridge notifications and healthcare updates.">
+
+    <title>Notifications | MediBridge</title>
+
+    <link rel="stylesheet" href="css/notifications.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/notifications.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html" data-translate="notificationsHome">Home</a>
+                <a href="professionals.html" data-translate="notificationsFindProfessionals">Find Professionals</a>
+                <a href="dashboard.html" data-translate="notificationsDashboard">Dashboard</a>
+                <a href="messages.html" data-translate="notificationsMessages">Messages</a>
+                <a href="notifications.html" class="active" data-translate="notificationsNav">Notifications</a>
+            </nav>
+
+            <select class="language-switcher" id="language-switcher" aria-label="Select language">
+                <option value="en">English</option>
+                <option value="ha">Hausa</option>
+                <option value="ig">Igbo</option>
+                <option value="yo">Yoruba</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+            </select>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Switch theme">
+                    ☾
+                </button>
+
+                <a href="login.html" class="logout-button" data-translate="notificationsLogout">Logout</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- NOTIFICATIONS SECTION -->
+
+    <main class="notifications-section">
+
+        <div class="container notifications-container">
+
+            <div class="notifications-heading">
+
+                <div>
+                    <span class="section-label" data-translate="notificationsPatientAccount">PATIENT ACCOUNT</span>
+
+                    <h1 data-translate="notificationsTitle">Notifications</h1>
+
+                    <p data-translate="notificationsIntroduction">
+                        Stay updated with your appointments and healthcare activities.
+                    </p>
+                </div>
+
+                <button id="mark-all-read" class="mark-all-button" data-translate="notificationsMarkAllRead">
+                    Mark all as read
+                </button>
+
+            </div>
+
+
+            <!-- NOTIFICATION SUMMARY -->
+
+            <div class="notification-summary">
+
+                <div class="summary-card">
+                    <span class="summary-icon">🔔</span>
+
+                    <div>
+                        <h3 id="total-notifications">5</h3>
+                        <p data-translate="notificationsTotal">Total Notifications</p>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <span class="summary-icon unread-icon">●</span>
+
+                    <div>
+                        <h3 id="unread-notifications">3</h3>
+                        <p data-translate="notificationsUnread">Unread Notifications</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- NOTIFICATION FILTERS -->
+
+            <div class="notification-controls">
+
+                <div class="notification-tabs">
+
+                    <button class="notification-tab active" data-filter="all"
+                        data-translate="notificationsAll">
+                        All
+                    </button>
+
+                    <button class="notification-tab" data-filter="unread"
+                        data-translate="notificationsUnreadFilter">
+                        Unread
+                    </button>
+
+                    <button class="notification-tab" data-filter="read"
+                        data-translate="notificationsReadFilter">
+                        Read
+                    </button>
+
+                </div>
+
+                <button id="clear-notifications" class="clear-button"
+                    data-translate="notificationsClearAll">
+                    Clear all
+                </button>
+
+            </div>
+
+
+            <!-- NOTIFICATION LIST -->
+
+            <div class="notification-list" id="notification-list">
+
+                <article class="notification-item unread" data-status="unread">
+
+                    <div class="notification-icon appointment-icon">
+                        📅
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-title-row">
+                            <h3 data-translate="notificationsAppointmentReminder">Appointment Reminder</h3>
+                            <span class="unread-indicator"></span>
+                        </div>
+
+                        <p data-translate="notificationsAppointmentText">
+                            Your demo appointment with Dr Daniel Okafor is scheduled
+                            for December 12 at 10:00 AM.
+                        </p>
+
+                        <span class="notification-time" data-translate="notificationsTodayTime">
+                            Today, 9:30 AM
+                        </span>
+
+                        <a href="booking.html" class="notification-link"
+                            data-translate="notificationsViewBooking">
+                            View Booking
+                        </a>
+
+                    </div>
+
+                    <button class="mark-read-button" data-translate="notificationsMarkRead">
+                        Mark as read
+                    </button>
+
+                </article>
+
+
+                <article class="notification-item unread" data-status="unread">
+
+                    <div class="notification-icon message-icon">
+                        💬
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-title-row">
+                            <h3 data-translate="notificationsNewMessage">New Message</h3>
+                            <span class="unread-indicator"></span>
+                        </div>
+
+                        <p data-translate="notificationsMessageText">
+                            You have a new demo message from Dr Daniel Okafor.
+                        </p>
+
+                        <span class="notification-time" data-translate="notificationsYesterdayTime">
+                            Yesterday, 4:15 PM
+                        </span>
+
+                        <a href="messages.html" class="notification-link"
+                            data-translate="notificationsViewMessage">
+                            View Message
+                        </a>
+
+                    </div>
+
+                    <button class="mark-read-button" data-translate="notificationsMarkRead">
+                        Mark as read
+                    </button>
+
+                </article>
+
+
+                <article class="notification-item unread" data-status="unread">
+
+                    <div class="notification-icon booking-icon">
+                        ✓
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-title-row">
+                            <h3 data-translate="notificationsBookingUpdate">Booking Request Update</h3>
+                            <span class="unread-indicator"></span>
+                        </div>
+
+                        <p data-translate="notificationsBookingText">
+                            Your sample booking request is awaiting confirmation.
+                            No real appointment has been created.
+                        </p>
+
+                        <span class="notification-time" data-translate="notificationsYesterdayMorning">
+                            Yesterday, 11:20 AM
+                        </span>
+
+                        <a href="dashboard.html#appointments" class="notification-link"
+                            data-translate="notificationsViewAppointments">
+                            View Appointments
+                        </a>
+
+                    </div>
+
+                    <button class="mark-read-button" data-translate="notificationsMarkRead">
+                        Mark as read
+                    </button>
+
+                </article>
+
+
+                <article class="notification-item read" data-status="read">
+
+                    <div class="notification-icon safety-icon">
+                        🛡️
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-title-row">
+                            <h3 data-translate="notificationsSafetyReminder">Safety Reminder</h3>
+                        </div>
+
+                        <p data-translate="notificationsSafetyText">
+                            Always protect your personal information and use
+                            trusted healthcare channels.
+                        </p>
+
+                        <span class="notification-time" data-translate="notificationsDecember3">
+                            December 3, 2:00 PM
+                        </span>
+
+                        <a href="safety.html" class="notification-link"
+                            data-translate="notificationsSafetyGuidelines">
+                            Read Safety Guidelines
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="notification-item read" data-status="read">
+
+                    <div class="notification-icon account-icon">
+                        👤
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-title-row">
+                            <h3 data-translate="notificationsWelcome">Welcome to MediBridge</h3>
+                        </div>
+
+                        <p data-translate="notificationsWelcomeText">
+                            Thank you for exploring MediBridge. Discover healthcare
+                            professionals and learn how the platform works.
+                        </p>
+
+                        <span class="notification-time" data-translate="notificationsDecember1">
+                            December 1, 10:00 AM
+                        </span>
+
+                        <a href="professionals.html" class="notification-link"
+                            data-translate="notificationsExploreProfessionals">
+                            Explore Professionals
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+
+            <div class="empty-notifications" id="empty-notifications" hidden>
+
+                <span class="empty-icon">🔔</span>
+
+                <h2 data-translate="notificationsEmptyTitle">No notifications found</h2>
+
+                <p data-translate="notificationsEmptyText">
+                    There are no notifications in this category.
+                </p>
+
+            </div>
+
+
+            <p class="demo-notice" data-translate="notificationsDemoNotice">
+                This is a frontend demonstration. These are sample notifications.
+                Real-time notifications will require backend integration.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p data-translate="notificationsFooterDescription">
+                        Healthcare, Closer to You.
+                        Connecting people with healthcare professionals
+                        through accessible healthcare services.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <div class="footer-column">
+                        <h3 data-translate="notificationsExplore">Explore</h3>
+
+                        <a href="index.html" data-translate="notificationsHome">Home</a>
+                        <a href="professionals.html" data-translate="notificationsFindProfessionals">Find Professionals</a>
+                        <a href="how-it-works.html" data-translate="notificationsHowItWorks">How It Works</a>
+                    </div>
+
+
+                    <div class="footer-column">
+                        <h3 data-translate="notificationsForPatients">For Patients</h3>
+
+                        <a href="login.html" data-translate="notificationsPatientLogin">Patient Login</a>
+                        <a href="register.html" data-translate="notificationsCreateAccount">Create an Account</a>
+                        <a href="dashboard.html" data-translate="notificationsDashboard">Dashboard</a>
+                        <a href="booking.html" data-translate="notificationsBookAppointment">Book an Appointment</a>
+                        <a href="messages.html" data-translate="notificationsMessages">Messages</a>
+                        <a href="notifications.html" data-translate="notificationsNav">Notifications</a>
+                    </div>
+
+
+                    <div class="footer-column">
+                        <h3 data-translate="notificationsSupport">Support</h3>
+
+                        <a href="safety.html" data-translate="notificationsSafety">Safety</a>
+                        <a href="contact.html" data-translate="notificationsContact">Contact Us</a>
+                        <a href="privacy.html" data-translate="notificationsPrivacy">Privacy Policy</a>
+                        <a href="terms.html" data-translate="notificationsTerms">Terms of Service</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p data-translate="notificationsCopyright">
+                    &copy; 2026 MediBridge. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

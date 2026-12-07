@@ -1,0 +1,862 @@
+
+/* =========================================
+   MEDIBRIDGE
+   PROFESSIONAL PROFILE PAGE
+   STANDALONE STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. COLOUR VARIABLES
+========================================= */
+
+:root {
+    --primary-color: #2563EB;
+    --secondary-color: #16324F;
+    --accent-color: #0F9D8A;
+
+    --background-color: #FFFFFF;
+    --surface-color: #F5F8FC;
+    --card-color: #FFFFFF;
+
+    --text-color: #1E293B;
+    --muted-color: #64748B;
+    --border-color: #E2E8F0;
+
+    --success-color: #15803D;
+    --warning-color: #D97706;
+    --danger-color: #DC2626;
+
+    --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+
+/* =========================================
+   2. DARK MODE VARIABLES
+========================================= */
+
+[data-theme="dark"] {
+    --primary-color: #3B82F6;
+    --secondary-color: #F1F5F9;
+    --accent-color: #2DD4BF;
+
+    --background-color: #0F172A;
+    --surface-color: #1E293B;
+    --card-color: #1E293B;
+
+    --text-color: #F1F5F9;
+    --muted-color: #94A3B8;
+    --border-color: #334155;
+
+    --success-color: #4ADE80;
+    --warning-color: #FBBF24;
+    --danger-color: #F87171;
+
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================================
+   3. GENERAL RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   4. SHARED HEADER
+========================================= */
+
+.site-header {
+    background-color: var(--card-color);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    white-space: nowrap;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.brand-highlight {
+    color: var(--primary-color);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.main-nav a {
+    color: var(--muted-color);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--primary-color);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background-color: var(--border-color);
+}
+
+
+/* =========================================
+   5. BUTTONS
+========================================= */
+
+.btn {
+    min-height: 42px;
+    padding: 10px 20px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #1D4ED8;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+
+/* =========================================
+   6. BREADCRUMB
+========================================= */
+
+.profile-breadcrumb-section {
+    padding: 22px 0;
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--muted-color);
+}
+
+.breadcrumb a {
+    color: var(--primary-color);
+    transition: color 0.2s ease;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb span:last-child {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+
+/* =========================================
+   7. PROFILE HERO
+========================================= */
+
+.profile-hero {
+    padding: 55px 0 35px;
+    background-color: var(--surface-color);
+}
+
+.profile-header-card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: var(--shadow);
+}
+
+.profile-image-wrapper {
+    width: 180px;
+    height: 180px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: var(--surface-color);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-header-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.demo-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 5px 12px;
+    border-radius: 30px;
+    background-color: rgba(217, 119, 6, 0.12);
+    color: var(--warning-color);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.profile-header-info h1 {
+    margin-bottom: 5px;
+    color: var(--secondary-color);
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.profile-header-info > p {
+    margin-bottom: 15px;
+    color: var(--muted-color);
+    font-size: 15px;
+}
+
+.profile-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.profile-meta span {
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+.profile-meta span:first-child {
+    color: var(--warning-color);
+    font-weight: 600;
+}
+
+#profile-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 17px;
+}
+
+#profile-services span {
+    padding: 6px 12px;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.verification-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 30px;
+    background-color: rgba(21, 128, 61, 0.1);
+    color: var(--success-color);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   8. PROFILE DETAILS SECTION
+========================================= */
+
+.profile-details-section {
+    padding: 55px 0 70px;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    align-items: start;
+    gap: 30px;
+}
+
+.profile-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.profile-content-card {
+    padding: 28px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.profile-content-card h2 {
+    margin-bottom: 16px;
+    color: var(--secondary-color);
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.profile-content-card p {
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.profile-content-card ul {
+    padding-left: 20px;
+    color: var(--muted-color);
+}
+
+.profile-content-card li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+    font-size: 14px;
+}
+
+.profile-content-card li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   9. AVAILABILITY INFORMATION
+========================================= */
+
+#profile-availability {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#profile-availability p,
+#profile-availability li {
+    font-size: 14px;
+}
+
+.availability-note {
+    margin-top: 18px;
+    padding: 13px 15px;
+    background-color: var(--surface-color);
+    border-left: 3px solid var(--warning-color);
+    border-radius: 5px;
+    color: var(--muted-color);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   10. IMPORTANT INFORMATION
+========================================= */
+
+.profile-content-card:last-child {
+    border-left: 4px solid var(--warning-color);
+}
+
+.profile-content-card:last-child p {
+    font-size: 13px;
+}
+
+
+/* =========================================
+   11. PROFILE SIDEBAR
+========================================= */
+
+.profile-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: sticky;
+    top: 105px;
+}
+
+.profile-fee-card,
+.profile-help-card {
+    padding: 25px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.fee-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+.profile-fee-card h2 {
+    margin-bottom: 8px;
+    color: var(--secondary-color);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.profile-fee-card > p {
+    margin-bottom: 20px;
+    color: var(--muted-color);
+    font-size: 12px;
+}
+
+.profile-booking-button {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.profile-booking-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.booking-note {
+    color: var(--muted-color);
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.profile-help-card h3 {
+    margin-bottom: 10px;
+    color: var(--secondary-color);
+    font-size: 17px;
+}
+
+.profile-help-card p {
+    margin-bottom: 18px;
+    color: var(--muted-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.profile-help-card .btn {
+    width: 100%;
+}
+
+
+/* =========================================
+   12. BACK TO DIRECTORY
+========================================= */
+
+.profile-back-section {
+    padding: 0 0 65px;
+}
+
+.back-to-directory {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 600;
+    transition: gap 0.2s ease;
+}
+
+.back-to-directory:hover {
+    gap: 13px;
+}
+
+
+/* =========================================
+   13. SHARED FOOTER
+========================================= */
+
+.site-footer {
+    padding: 55px 0 20px;
+    background-color: var(--secondary-color);
+    color: #FFFFFF;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 35px;
+}
+
+.footer-brand .brand {
+    margin-bottom: 15px;
+    color: #FFFFFF;
+}
+
+.footer-brand p {
+    max-width: 320px;
+    color: #CBD5E1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-links h3 {
+    margin-bottom: 16px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.footer-links a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 10px;
+    color: #CBD5E1;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #FFFFFF;
+}
+
+.footer-bottom {
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    color: #CBD5E1;
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* =========================================
+   14. DARK MODE ADJUSTMENTS
+========================================= */
+
+[data-theme="dark"] .site-footer {
+    background-color: #080F1E;
+}
+
+[data-theme="dark"] .demo-label {
+    background-color: rgba(251, 191, 36, 0.12);
+}
+
+[data-theme="dark"] .verification-badge {
+    background-color: rgba(74, 222, 128, 0.1);
+}
+
+
+/* =========================================
+   15. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .main-nav {
+        gap: 16px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .profile-layout {
+        grid-template-columns: minmax(0, 1fr) 280px;
+        gap: 20px;
+    }
+
+    .profile-header-card {
+        padding: 28px;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-top: 10px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-sidebar {
+        position: static;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+    }
+
+    .profile-header-card {
+        align-items: flex-start;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .header-container {
+        gap: 15px;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    .brand-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 22px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .header-actions .btn {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    .theme-toggle {
+        width: 36px;
+        height: 36px;
+    }
+
+    .main-nav {
+        gap: 13px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .profile-breadcrumb-section {
+        padding: 16px 0;
+    }
+
+    .breadcrumb {
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    .profile-hero {
+        padding: 30px 0;
+    }
+
+    .profile-header-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .profile-image-wrapper {
+        width: 125px;
+        height: 125px;
+    }
+
+    .profile-header-info h1 {
+        font-size: 23px;
+    }
+
+    .profile-header-info > p {
+        font-size: 13px;
+    }
+
+    .profile-meta {
+        gap: 10px;
+    }
+
+    .profile-meta span {
+        font-size: 11px;
+    }
+
+    .profile-details-section {
+        padding: 35px 0 45px;
+    }
+
+    .profile-content-card {
+        padding: 21px;
+    }
+
+    .profile-content-card h2 {
+        font-size: 17px;
+    }
+
+    .profile-content-card p,
+    .profile-content-card li {
+        font-size: 13px;
+    }
+
+    .profile-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-fee-card,
+    .profile-help-card {
+        padding: 22px;
+    }
+
+    .profile-back-section {
+        padding-bottom: 45px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+}
+
+/* ========================================
+   LANGUAGE SELECTOR
+======================================== */
+
+.language-switcher {
+    padding: 9px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-switcher:focus {
+    border-color: var(--primary);
+}

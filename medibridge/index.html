@@ -1,0 +1,937 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Find and book healthcare professionals for online consultations and home healthcare services with MediBridge.">
+
+    <title>MediBridge | Healthcare, Closer to You</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="logo-icon">
+                    <span class="medical-cross">+</span>
+                </span>
+
+                <span class="brand-text">
+                    <strong>MediBridge</strong>
+                    <small data-translate="healthcareCloser">Healthcare, Closer to You</small>
+                </span>
+            </a>
+
+            <nav class="main-nav">
+
+                <a href="index.html" class="active" data-translate="home">
+                    Home
+                </a>
+
+                <a href="professionals.html" data-translate="findProfessionals">
+                    Find Professionals
+                </a>
+
+                <a href="how-it-works.html" data-translate="howItWorks">
+                    How It Works
+                </a>
+
+                <a href="safety.html" data-translate="safety">
+                    Safety
+                </a>
+
+                <a href="contact.html" data-translate="contact">
+                    Contact
+                </a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="theme-toggle" type="button"
+                    aria-label="Toggle dark mode">
+                    <span>☾</span>
+                </button>
+
+                <a href="contact.html" class="login-link" data-translate="contactUs">
+                    Contact Us
+                </a>
+
+                <select class="language-switcher" id="language-switcher" aria-label="Select language">
+                    <option value="en">English</option>
+                    <option value="ha">Hausa</option>
+                    <option value="ig">Igbo</option>
+                    <option value="yo">Yoruba</option>
+                    <option value="fr">French</option>
+                    <option value="es">Spanish</option>
+                </select>
+
+                <a href="professional-register.html" class="btn btn-primary header-btn"
+                    data-translate="joinAsProfessional">
+                    Join as a Professional
+                </a>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero-section">
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <span class="eyebrow" data-translate="heroEyebrow">
+                    HEALTHCARE, CLOSER TO YOU
+                </span>
+
+                <h1 data-translate="heroTitle">
+                    Quality healthcare,
+                    <span data-translate="heroTitleHighlight">within your reach.</span>
+                </h1>
+
+                <p data-translate="heroDescription">
+                    Find trusted healthcare professionals, book online
+                    consultations or arrange home healthcare services
+                    without unnecessary complications.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="professionals.html" class="btn btn-primary"
+                        data-translate="findProfessional">
+                        Find a Professional
+                    </a>
+
+                    <a href="how-it-works.html" class="text-link">
+                        <span data-translate="howItWorks">How It Works</span> →
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-check">✓</span>
+
+                    <span data-translate="heroNote">
+                        Discover healthcare services that fit your needs.
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <img
+                    src="images/doctor.jpg"
+                    alt="Healthcare professional attending to a patient"
+                    class="hero-image">
+
+                <div class="floating-card floating-card-one">
+                    <span class="floating-icon">✓</span>
+                    <strong data-translate="professionalCare">Professional care</strong>
+                </div>
+
+                <div class="floating-card floating-card-two">
+                    <strong data-translate="careCloser">
+                        Care that comes closer
+                    </strong>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SEARCH SECTION -->
+
+    <section class="search-section">
+        <div class="container">
+
+            <div class="search-panel">
+
+                <div class="search-heading">
+
+                    <h2 data-translate="searchHeading">
+                        Find the care you need
+                    </h2>
+
+                    <p data-translate="searchDescription">
+                        Search for healthcare professionals and services.
+                    </p>
+
+                </div>
+
+                <form class="search-form" action="professionals.html">
+
+                    <div class="form-group">
+
+                        <label for="service" data-translate="healthcareService">
+                            Healthcare service
+                        </label>
+
+                        <select id="service" name="service">
+
+                            <option value="" data-translate="selectService">
+                                Select a service
+                            </option>
+
+                            <option value="doctor" data-translate="generalDoctor">
+                                General Doctor
+                            </option>
+
+                            <option value="nurse" data-translate="nursingCare">
+                                Nursing Care
+                            </option>
+
+                            <option value="specialist" data-translate="specialistCare">
+                                Specialist Care
+                            </option>
+
+                            <option value="home-care" data-translate="homeHealthcare">
+                                Home Healthcare
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="location" data-translate="location">
+                            Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="location"
+                            name="location"
+                            placeholder="Enter your location"
+                            data-translate-placeholder="enterLocation">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="care-type" data-translate="typeOfCare">
+                            Type of care
+                        </label>
+
+                        <select id="care-type" name="care-type">
+
+                            <option value="" data-translate="selectCareType">
+                                Select care type
+                            </option>
+
+                            <option value="online" data-translate="onlineConsultation">
+                                Online Consultation
+                            </option>
+
+                            <option value="home" data-translate="homeVisit">
+                                Home Visit
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button type="submit" class="btn btn-primary search-btn"
+                        data-translate="search">
+                        Search
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section class="section services-section">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow" data-translate="ourServices">
+                        OUR SERVICES
+                    </span>
+
+                    <h2 data-translate="servicesHeading">
+                        Healthcare services for your needs
+                    </h2>
+
+                    <p data-translate="servicesDescription">
+                        Explore different healthcare services and connect
+                        with professionals who can provide the care you need.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <!-- GENERAL DOCTOR -->
+
+                <article class="service-card">
+
+                    <div class="service-icon blue-icon">
+                        ✚
+                    </div>
+
+                    <h3 data-translate="generalDoctors">
+                        General Doctors
+                    </h3>
+
+                    <p data-translate="generalDoctorsDescription">
+                        Connect with medical doctors for general health
+                        concerns, consultations and medical guidance.
+                    </p>
+
+                    <a href="professionals.html" class="text-link">
+                        <span data-translate="findDoctor">Find a Doctor</span> →
+                    </a>
+
+                </article>
+
+
+                <!-- NURSING CARE -->
+
+                <article class="service-card">
+
+                    <div class="service-icon teal-icon">
+                        ♡
+                    </div>
+
+                    <h3 data-translate="nursingCare">
+                        Nursing Care
+                    </h3>
+
+                    <p data-translate="nursingDescription">
+                        Find nursing professionals for eligible care needs,
+                        assistance and support at home.
+                    </p>
+
+                    <a href="professionals.html" class="text-link">
+                        <span data-translate="findNurse">Find a Nurse</span> →
+                    </a>
+
+                </article>
+
+
+                <!-- SPECIALIST CARE -->
+
+                <article class="service-card">
+
+                    <div class="service-icon orange-icon">
+                        ✚
+                    </div>
+
+                    <h3 data-translate="specialistCare">
+                        Specialist Care
+                    </h3>
+
+                    <p data-translate="specialistDescription">
+                        Explore healthcare professionals across different
+                        medical specialties.
+                    </p>
+
+                    <a href="professionals.html" class="text-link">
+                        <span data-translate="exploreSpecialties">Explore Specialties</span> →
+                    </a>
+
+                </article>
+
+
+                <!-- HOME HEALTHCARE -->
+
+                <article class="service-card service-image-card">
+
+                    <img
+                        src="images/professional.jpg"
+                        alt="Healthcare professional providing patient care"
+                        class="service-image">
+
+                    <div class="service-card-content">
+
+                        <h3 data-translate="homeHealthcare">
+                            Home Healthcare
+                        </h3>
+
+                        <p data-translate="homeHealthcareDescription">
+                            Access eligible healthcare services from the
+                            comfort and convenience of your home.
+                        </p>
+
+                        <a href="professionals.html" class="text-link">
+                            <span data-translate="exploreHomeCare">Explore Home Care</span> →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FEATURED PROFESSIONALS -->
+
+    <section class="section professionals-section">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow" data-translate="meetProfessionals">
+                        MEET THE PROFESSIONALS
+                    </span>
+
+                    <h2 data-translate="professionalsHeading">
+                        Explore healthcare professionals
+                    </h2>
+
+                    <p data-translate="professionalsDescription">
+                        Get introduced to professionals offering different
+                        healthcare services through MediBridge.
+                    </p>
+
+                </div>
+
+                <a href="professionals.html" class="text-link">
+                    <span data-translate="viewAllProfessionals">View All Professionals</span> →
+                </a>
+
+            </div>
+
+
+            <div class="professionals-grid">
+
+                <!-- PROFESSIONAL ONE -->
+
+                <article class="professional-card">
+
+                    <img
+                        src="images/docexam.jpg"
+                        alt="Dr. Daniel Okafor"
+                        class="professional-image">
+
+                    <div class="professional-card-content">
+
+                        <span class="demo-label" data-translate="sampleProfile">
+                            Sample Profile
+                        </span>
+
+                        <h3>Dr. Daniel Okafor</h3>
+
+                        <p class="professional-specialty"
+                            data-translate="generalPractitioner">
+                            General Practitioner
+                        </p>
+
+                        <div class="professional-meta">
+                            <span data-translate="onlineConsultation">
+                                Online Consultation
+                            </span>
+
+                            <span data-translate="homeVisits">
+                                Home Visits
+                            </span>
+                        </div>
+
+                        <a href="professional-profile.html?id=daniel"
+                            class="btn btn-primary card-btn"
+                            data-translate="viewProfile">
+                            View Profile
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROFESSIONAL TWO -->
+
+                <article class="professional-card">
+
+                    <img
+                        src="images/nurse.jpg"
+                        alt="Amaka Nwosu"
+                        class="professional-image">
+
+                    <div class="professional-card-content">
+
+                        <span class="demo-label" data-translate="sampleProfile">
+                            Sample Profile
+                        </span>
+
+                        <h3>Amaka Nwosu</h3>
+
+                        <p class="professional-specialty"
+                            data-translate="registeredNurse">
+                            Registered Nurse
+                        </p>
+
+                        <div class="professional-meta">
+
+                            <span data-translate="nursingCare">
+                                Nursing Care
+                            </span>
+
+                            <span data-translate="homeVisits">
+                                Home Visits
+                            </span>
+
+                        </div>
+
+                        <a href="professional-profile.html?id=amaka"
+                            class="btn btn-primary card-btn"
+                            data-translate="viewProfile">
+                            View Profile
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROFESSIONAL THREE -->
+
+                <article class="professional-card">
+
+                    <img
+                        src="images/femaledoc.jpg"
+                        alt="Dr. Esther Obi"
+                        class="professional-image">
+
+                    <div class="professional-card-content">
+
+                        <span class="demo-label" data-translate="sampleProfile">
+                            Sample Profile
+                        </span>
+
+                        <h3>Dr. Esther Obi</h3>
+
+                        <p class="professional-specialty"
+                            data-translate="paediatrician">
+                            Paediatrician
+                        </p>
+
+                        <div class="professional-meta">
+
+                            <span data-translate="onlineConsultation">
+                                Online Consultation
+                            </span>
+
+                            <span data-translate="homeVisits">
+                                Home Visits
+                            </span>
+
+                        </div>
+
+                        <a href="professional-profile.html?id=esther"
+                            class="btn btn-primary card-btn"
+                            data-translate="viewProfile">
+                            View Profile
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <p class="demo-notice" data-translate="sampleProfilesNotice">
+                The professionals displayed above are sample profiles
+                for demonstration purposes.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- HOW IT WORKS SECTION -->
+
+    <section class="section how-section">
+        <div class="container">
+
+            <div class="section-heading centered-heading">
+
+                <span class="eyebrow" data-translate="howItWorks">
+                    HOW IT WORKS
+                </span>
+
+                <h2 data-translate="gettingHealthcareSimpler">
+                    Getting healthcare made simpler
+                </h2>
+
+                <p data-translate="howItWorksDescription">
+                    A straightforward process to help you find,
+                    book and receive healthcare services.
+                </p>
+
+            </div>
+
+
+            <div class="steps-grid">
+
+                <article class="step-card">
+
+                    <span class="step-number">01</span>
+
+                    <h3 data-translate="findProfessionalStep">
+                        Find a Professional
+                    </h3>
+
+                    <p data-translate="findProfessionalStepDescription">
+                        Browse healthcare professionals based on their
+                        specialties, services and availability.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <span class="step-number">02</span>
+
+                    <h3 data-translate="chooseServiceStep">
+                        Choose Your Service
+                    </h3>
+
+                    <p data-translate="chooseServiceStepDescription">
+                        Select an online consultation or an eligible
+                        home healthcare service.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <span class="step-number">03</span>
+
+                    <h3 data-translate="bookAppointmentStep">
+                        Book an Appointment
+                    </h3>
+
+                    <p data-translate="bookAppointmentStepDescription">
+                        Select a convenient date and available time
+                        for your appointment.
+                    </p>
+
+                </article>
+
+
+                <article class="step-card">
+
+                    <span class="step-number">04</span>
+
+                    <h3 data-translate="receiveCareStep">
+                        Receive Care
+                    </h3>
+
+                    <p data-translate="receiveCareStepDescription">
+                        Connect with your selected healthcare professional
+                        and receive the care you need.
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <div class="centered-heading">
+
+                <a href="how-it-works.html" class="text-link">
+                    <span data-translate="learnHowItWorks">
+                        Learn More About How It Works
+                    </span> →
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SAFETY AND TRUST SECTION -->
+
+    <section class="section safety-section">
+        <div class="container safety-container">
+
+            <div class="safety-content">
+
+                <span class="eyebrow" data-translate="safetyAndTrust">
+                    SAFETY AND TRUST
+                </span>
+
+                <h2 data-translate="safetyHeading">
+                    Your safety matters at every step
+                </h2>
+
+                <p data-translate="safetyDescription">
+                    Choosing a healthcare professional requires confidence.
+                    MediBridge is being designed with features that support
+                    safer connections between patients and professionals.
+                </p>
+
+
+                <ul class="safety-list">
+
+                    <li class="safety-item">
+                        <span class="safety-check">✓</span>
+                        <span data-translate="credentialVerification">
+                            Professional credential verification
+                        </span>
+                    </li>
+
+                    <li class="safety-item">
+                        <span class="safety-check">✓</span>
+                        <span data-translate="professionalInformation">
+                            Professional profiles and service information
+                        </span>
+                    </li>
+
+                    <li class="safety-item">
+                        <span class="safety-check">✓</span>
+                        <span data-translate="appointmentManagement">
+                            Appointment and availability management
+                        </span>
+                    </li>
+
+                    <li class="safety-item">
+                        <span class="safety-check">✓</span>
+                        <span data-translate="reportingSupport">
+                            Reporting and safety support features
+                        </span>
+                    </li>
+
+                </ul>
+
+                <a href="safety.html" class="text-link">
+                    <span data-translate="learnAboutSafety">Learn About Safety</span> →
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+
+    <section class="cta-section">
+        <div class="container cta-container">
+
+            <div>
+
+                <span class="eyebrow" data-translate="getStarted">
+                    GET STARTED WITH MEDIBRIDGE
+                </span>
+
+                <h2 data-translate="ctaHeading">
+                    Find healthcare that works for you.
+                </h2>
+
+                <p data-translate="ctaDescription">
+                    Explore healthcare professionals and discover
+                    convenient ways to access care.
+                </p>
+
+            </div>
+
+            <a href="professionals.html" class="btn btn-light"
+                data-translate="findProfessional">
+                Find a Professional
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- BRAND -->
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand footer-logo">
+
+                        <span class="logo-icon">
+                            <span class="medical-cross">+</span>
+                        </span>
+
+                        <span class="brand-text">
+                            <strong>MediBridge</strong>
+                            <small data-translate="healthcareCloser">
+                                Healthcare, Closer to You
+                            </small>
+                        </span>
+
+                    </a>
+
+                    <p data-translate="footerBrandDescription">
+                        Connecting patients with healthcare professionals
+                        and making access to care more convenient.
+                    </p>
+
+                </div>
+
+
+                <!-- EXPLORE -->
+
+                <div class="footer-column">
+
+                    <h4 data-translate="explore">Explore</h4>
+
+                    <a href="index.html" data-translate="home">Home</a>
+
+                    <a href="professionals.html" data-translate="findProfessionals">
+                        Find Professionals
+                    </a>
+
+                    <a href="how-it-works.html" data-translate="howItWorks">
+                        How It Works
+                    </a>
+
+                    <a href="safety.html" data-translate="safetyAndTrust">
+                        Safety & Trust
+                    </a>
+
+                </div>
+
+
+                <!-- PATIENTS -->
+
+                <div class="footer-column">
+
+                    <h4 data-translate="forPatients">For Patients</h4>
+
+                    <a href="login.html" data-translate="patientLogin">
+                        Patient Login
+                    </a>
+
+                    <a href="register.html" data-translate="createAccount">
+                        Create an Account
+                    </a>
+
+                    <a href="dashboard.html" data-translate="dashboard">
+                        Dashboard
+                    </a>
+
+                    <a href="booking.html" data-translate="bookAppointment">
+                        Book an Appointment
+                    </a>
+
+                    <a href="language.html" data-translate="languagePreferences">
+                        Language Preferences
+                    </a>
+
+                </div>
+
+
+                <!-- PROFESSIONALS -->
+
+                <div class="footer-column">
+
+                    <h4 data-translate="forProfessionals">For Professionals</h4>
+
+                    <a href="professional-register.html" data-translate="joinMediBridge">
+                        Join MediBridge
+                    </a>
+
+                    <a href="contact.html" data-translate="professionalEnquiries">
+                        Professional Enquiries
+                    </a>
+
+                </div>
+
+
+                <!-- SUPPORT -->
+
+                <div class="footer-column">
+
+                    <h4 data-translate="support">Support</h4>
+
+                    <a href="contact.html" data-translate="contact">
+                        Contact Us
+                    </a>
+
+                    <a href="privacy.html" data-translate="privacyPolicy">
+                        Privacy Policy
+                    </a>
+
+                    <a href="terms.html" data-translate="termsOfService">
+                        Terms of Service
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 MediBridge. All rights reserved.
+                </p>
+
+                <p class="footer-disclaimer" data-translate="footerDisclaimer">
+                    MediBridge is a healthcare connection platform
+                    and is not a substitute for emergency medical services.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

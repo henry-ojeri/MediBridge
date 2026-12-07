@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Log in to your MediBridge patient account to access healthcare services.">
+
+    <title>Patient Login | MediBridge</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <script src="JS/theme.js" defer></script>
+    <script src="JS/translations.js" defer></script>
+    <script src="JS/language.js" defer></script>
+    <script src="JS/login.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Medi<span class="brand-highlight">Bridge</span></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+
+                <a href="index.html" data-translate="home">
+                    Home
+                </a>
+
+                <a href="professionals.html" data-translate="findProfessionals">
+                    Find Professionals
+                </a>
+
+                <a href="how-it-works.html" data-translate="howItWorks">
+                    How It Works
+                </a>
+
+                <a href="safety.html" data-translate="safety">
+                    Safety & Trust
+                </a>
+
+                <a href="contact.html" data-translate="contact">
+                    Contact
+                </a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <select class="language-switcher" id="language-switcher"
+                    aria-label="Select language">
+
+                    <option value="en">English</option>
+                    <option value="ha">Hausa</option>
+                    <option value="ig">Igbo</option>
+                    <option value="yo">Yoruba</option>
+                    <option value="fr">French</option>
+                    <option value="es">Spanish</option>
+
+                </select>
+
+                <button
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                    ◐
+                </button>
+
+                <a href="register.html" class="btn btn-primary"
+                    data-translate="createAccount">
+                    Create Account
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LOGIN SECTION -->
+
+    <main>
+
+        <section class="login-section">
+
+            <div class="container login-container">
+
+                <!-- LOGIN INTRODUCTION -->
+
+                <div class="login-intro">
+
+                    <span class="eyebrow" data-translate="patientAccount">
+                        PATIENT ACCOUNT
+                    </span>
+
+                    <h1>
+                        <span data-translate="welcomeBack">
+                            Welcome Back to
+                        </span>
+
+                        <span>MediBridge</span>
+                    </h1>
+
+                    <p data-translate="loginIntroDescription">
+                        Log in to access your account and stay connected
+                        with healthcare professionals.
+                    </p>
+
+                    <div class="login-benefits">
+
+                        <div class="login-benefit">
+                            <span class="benefit-check">✓</span>
+                            <span data-translate="manageHealthcareActivities">
+                                Manage your healthcare activities
+                            </span>
+                        </div>
+
+                        <div class="login-benefit">
+                            <span class="benefit-check">✓</span>
+                            <span data-translate="connectHealthcareProfessionals">
+                                Connect with healthcare professionals
+                            </span>
+                        </div>
+
+                        <div class="login-benefit">
+                            <span class="benefit-check">✓</span>
+                            <span data-translate="trackAppointments">
+                                Keep track of your appointments
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+
+                <div class="login-card">
+
+                    <div class="login-card-heading">
+
+                        <h2 data-translate="patientLogin">
+                            Patient Login
+                        </h2>
+
+                        <p data-translate="loginFormDescription">
+                            Enter your account details to continue.
+                        </p>
+
+                    </div>
+
+
+                    <form id="patient-login-form" class="login-form">
+
+                        <div class="form-group">
+
+                            <label for="login-email" data-translate="emailAddress">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="login-email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                data-translate-placeholder="enterEmailAddress"
+                                autocomplete="email"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="login-password" data-translate="password">
+                                Password
+                            </label>
+
+                            <div class="password-input-wrapper">
+
+                                <input
+                                    type="password"
+                                    id="login-password"
+                                    name="password"
+                                    placeholder="Enter your password"
+                                    data-translate-placeholder="enterPassword"
+                                    autocomplete="current-password"
+                                    required>
+
+                                <button
+                                    type="button"
+                                    class="password-toggle"
+                                    id="password-toggle"
+                                    aria-label="Show password"
+                                    data-translate="showPassword">
+                                    Show
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="login-form-options">
+
+                            <label class="remember-option">
+
+                                <input
+                                    type="checkbox"
+                                    id="remember-me"
+                                    name="remember">
+
+                                <span data-translate="rememberMe">
+                                    Remember me
+                                </span>
+
+                            </label>
+
+                            <span class="forgot-password"
+                                data-translate="passwordRecoveryComingSoon">
+                                Password recovery coming soon
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary login-submit-button"
+                            data-translate="logIn">
+                            Log In
+                        </button>
+
+
+                        <p
+                            id="login-message"
+                            class="login-message"
+                            role="status"
+                            aria-live="polite">
+                        </p>
+
+                    </form>
+
+
+                    <div class="login-divider">
+                        <span data-translate="newToMediBridge">
+                            New to MediBridge?
+                        </span>
+                    </div>
+
+
+                    <a href="register.html" class="create-account-link"
+                        data-translate="createPatientAccount">
+                        Create a Patient Account
+                    </a>
+
+
+                    <p class="login-demo-notice"
+                        data-translate="loginDemoNotice">
+                        This login page is currently a frontend
+                        demonstration. Account authentication is
+                        not yet available.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand">
+                        <span class="brand-icon">+</span>
+                        <span>Medi<span class="brand-highlight">Bridge</span></span>
+                    </a>
+
+                    <p data-translate="loginFooterDescription">
+                        Healthcare, Closer to You.
+                        Connecting people with healthcare professionals
+                        through accessible healthcare services.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="explore">
+                        Explore
+                    </h3>
+
+                    <a href="index.html" data-translate="home">
+                        Home
+                    </a>
+
+                    <a href="professionals.html"
+                        data-translate="findProfessionals">
+                        Find Professionals
+                    </a>
+
+                    <a href="how-it-works.html"
+                        data-translate="howItWorks">
+                        How It Works
+                    </a>
+
+                    <a href="safety.html" data-translate="safety">
+                        Safety & Trust
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="forPatients">
+                        For Patients
+                    </h3>
+
+                    <a href="login.html" data-translate="patientLogin">
+                        Patient Login
+                    </a>
+
+                    <a href="register.html" data-translate="createAccount">
+                        Create an Account
+                    </a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3 data-translate="support">
+                        Support
+                    </h3>
+
+                    <a href="contact.html" data-translate="contactUs">
+                        Contact Us
+                    </a>
+
+                    <a href="privacy.html" data-translate="privacyPolicy">
+                        Privacy Policy
+                    </a>
+
+                    <a href="terms.html" data-translate="termsOfService">
+                        Terms of Service
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 MediBridge.
+                    <span data-translate="allRightsReserved">
+                        All rights reserved.
+                    </span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
