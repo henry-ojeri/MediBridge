@@ -37,8 +37,8 @@ const mediBridgeTranslations = {
         // Homepage hero
         joinAsProfessional: "Join as a Professional",
         heroEyebrow: "YOUR HEALTHCARE CONNECTION",
-        heroTitle: "Quality healthcare,",
-        heroTitleHighlight: "within your reach.",
+        howHeroTitle: "Getting Healthcare Should Be",
+        howHeroTitleHighlight: "Simple",
         heroDescription: "Find healthcare professionals, book appointments and access care from the comfort of your home.",
         findProfessional: "Find a Professional",
         heroNote: "Connecting patients with healthcare professionals.",
@@ -1005,12 +1005,6 @@ const mediBridgeTranslations = {
         notificationsCopyright: "© 2026 MediBridge. All rights reserved.",
         notificationsClearConfirmation: "Are you sure you want to clear all notifications?"
 
-
-
-
-
-
-
     },
 
 
@@ -1197,7 +1191,7 @@ const mediBridgeTranslations = {
 
 
         howHeroEyebrow: "YADDA MEDIBRIDGE KE AIKI",
-        howHeroTitle: "Samun Kula da Lafiya Ya Kamata Ya Zama Mai Sauƙi",
+        howHeroTitle: "Samun Kiwon Lafiya Ya Kamata Ya Zama",
         howHeroTitleHighlight: "Mai Sauƙi",
         howHeroDescription: "MediBridge yana sauƙaƙa nemo ƙwararrun ma'aikatan lafiya da samun kulawar lafiyar da kuke buƙata.",
         findProfessional: "Nemo Ma'aikacin Lafiya",
@@ -6005,8 +5999,9 @@ const mediBridgeTranslations = {
         notificationsPrivacy: "Política de privacidad",
         notificationsTerms: "Términos de servicio",
         notificationsCopyright: "© 2026 MediBridge. Todos los derechos reservados.",
-        notificationsClearConfirmation: "¿Estás seguro de que quieres borrar todas las notificaciones?"
-
+        notificationsClearConfirmation: "¿Estás seguro de que quieres borrar todas las notificaciones?",
+        howHeroTitle: "El acceso a la atención médica debe ser",
+        howHeroTitleHighlight: "sencillo",
 
 
 

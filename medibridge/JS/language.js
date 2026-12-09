@@ -26,6 +26,62 @@ const savedLanguage = mediBridgeTranslations[storedLanguage]
     ? storedLanguage
     : "en";
 
+    // ========================================
+// HOW IT WORKS HERO HEADING
+// ========================================
+
+function translateHowHeroHeading(translations) {
+
+    const heading = document.querySelector(".page-heading h1");
+
+    if (!heading) {
+        return;
+    }
+
+    const headingTranslations = {
+        en: {
+            first: "Getting Healthcare Should Be",
+            highlight: "Simple"
+        },
+
+        ha: {
+            first: "Samun Kiwon Lafiya Ya Kamata Ya Zama",
+            highlight: "Mai Sauƙi"
+        },
+
+        ig: {
+            first: "Inweta Nlekọta Ahụike Kwesịrị Ịdị",
+            highlight: "Mfe"
+        },
+
+        yo: {
+            first: "Gbigba Itọju Ilera Yẹ Kí Ó",
+            highlight: "Rọrùn"
+        },
+
+        fr: {
+            first: "Accéder aux soins de santé devrait être",
+            highlight: "simple"
+        },
+
+        es: {
+            first: "Acceder a la atención médica debería ser",
+            highlight: "sencillo"
+        }
+    };
+
+    const selectedHeading = headingTranslations[document.documentElement.lang];
+
+    if (!selectedHeading) {
+        return;
+    }
+
+    heading.innerHTML = `
+        ${selectedHeading.first}
+        <span class="highlight-text">${selectedHeading.highlight}</span>
+    `;
+}
+
 
 // ========================================
 // 3. APPLY TRANSLATIONS
@@ -42,6 +98,8 @@ function applyTranslations(language) {
 
     // Update the HTML language attribute
     document.documentElement.lang = language;
+
+    translateHowHeroHeading(translations);
 
 
     // Translate normal HTML text
