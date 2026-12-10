@@ -32,7 +32,7 @@ const savedLanguage = mediBridgeTranslations[storedLanguage]
 
 function translateHowHeroHeading(translations) {
 
-    const heading = document.querySelector(".page-heading h1");
+    const heading = document.querySelector(".how-hero .page-heading h1");
 
     if (!heading) {
         return;
